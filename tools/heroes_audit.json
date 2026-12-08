@@ -1,0 +1,4654 @@
+{
+  "heroes": [
+    {
+      "id": 1001,
+      "name": "Darius",
+      "name_raw": "Darius",
+      "desc": "Hàng trước - tấn công vật lý, dùng búa chiến sắc bén tấn công kẻ địch ở hàng trước",
+      "skin_name": "Darius",
+      "text": "Dục huyết xung phong！",
+      "card": [
+        "card_darius01",
+        "card_darius02"
+      ],
+      "card_name": "heroname20",
+      "prop_type": 1,
+      "row_type": 1,
+      "main_skill": 10013,
+      "other_skills": [
+        10011,
+        10012,
+        10014,
+        10015,
+        10016
+      ],
+      "init_star": 2,
+      "is_hide": false
+    },
+    {
+      "id": 1002,
+      "name": "Annie",
+      "name_raw": "Annie",
+      "desc": "Hàng giữa - tấn công gây sát thương phép cho xung quanh, triệu hồi Tibers đến trợ chiến.",
+      "skin_name": "Annie",
+      "text": "Nếm thử ma pháp của ta",
+      "card": [
+        "card_annie",
+        "card_annie02"
+      ],
+      "card_name": "heroname21",
+      "prop_type": 2,
+      "row_type": 2,
+      "main_skill": 10023,
+      "other_skills": [
+        10021,
+        10022,
+        10024,
+        10025,
+        10026
+      ],
+      "init_star": 1,
+      "is_hide": false
+    },
+    {
+      "id": 1003,
+      "name": "Syndra",
+      "name_raw": "Syndra",
+      "desc": "Hàng giữa - tấn công phép, có rất nhiều kỹ năng AOE, liên tục phóng ra quả cầu hư không sát thương kẻ địch.",
+      "skin_name": "Syndra",
+      "text": "Đố kị ta ư? Đồ ngốc.",
+      "card": [
+        "card_syndra01",
+        "card_syndra02"
+      ],
+      "card_name": "heroname16",
+      "prop_type": 2,
+      "row_type": 2,
+      "main_skill": 10033,
+      "other_skills": [
+        10031,
+        10032,
+        10034,
+        10035,
+        10036
+      ],
+      "init_star": 2,
+      "is_hide": false
+    },
+    {
+      "id": 1004,
+      "name": "Ahri",
+      "name_raw": "Ahri",
+      "desc": "Hàng giữa - tấn công phép, giỏi mê hoặc đối thủ, điều khiển ngọc gây sát thương nặng cho kẻ địch.",
+      "skin_name": "Ahri",
+      "text": "Để chúng tôi thử.",
+      "card": [
+        "card_ahri",
+        "card_ahri02"
+      ],
+      "card_name": "heroname02",
+      "prop_type": 2,
+      "row_type": 2,
+      "main_skill": 10043,
+      "other_skills": [
+        10041,
+        10042,
+        10044,
+        10045,
+        10046
+      ],
+      "init_star": 1,
+      "is_hide": false
+    },
+    {
+      "id": 1005,
+      "name": "Soraka",
+      "name_raw": "Soraka",
+      "desc": "Ở hàng sau hỗ trợ. Có thể hồi máu cho đồng đội và triệu hoán mưa sao băng sát thương kẻ địch.",
+      "skin_name": "Soraka",
+      "text": "Các chòm sao sẽ dẫn đường",
+      "card": [
+        "card_soraka",
+        "card_soraka02"
+      ],
+      "card_name": "heroname28",
+      "prop_type": 2,
+      "row_type": 3,
+      "main_skill": 10053,
+      "other_skills": [
+        10051,
+        10052,
+        10054,
+        10055,
+        10056
+      ],
+      "init_star": 1,
+      "is_hide": false
+    },
+    {
+      "id": 1006,
+      "name": "Karthus",
+      "name_raw": "Karthus",
+      "desc": "Hàng giữa - tấn công phép, gây ra sát thương phép cực lớn cho toàn quân địch",
+      "skin_name": "Karthus",
+      "text": "Để ta hát cho người nghe!",
+      "card": [
+        "card_karthus",
+        "card_karthus02"
+      ],
+      "card_name": "heroname03",
+      "prop_type": 2,
+      "row_type": 2,
+      "main_skill": 10063,
+      "other_skills": [
+        10061,
+        10062,
+        10064,
+        10065,
+        10066
+      ],
+      "init_star": 3,
+      "is_hide": false
+    },
+    {
+      "id": 1007,
+      "name": "Ashe",
+      "name_raw": "Ashe",
+      "desc": "Hàng sau - tấn công vật lý, có nhiều loại kỹ năng giúp tăng tấn công và khống chế kẻ địch.",
+      "skin_name": "Ashe",
+      "text": "Chuẩn bị 1 phát nào?",
+      "card": [
+        "card_ashe01",
+        "card_ashe02"
+      ],
+      "card_name": "heroname37",
+      "prop_type": 1,
+      "row_type": 3,
+      "main_skill": 10073,
+      "other_skills": [
+        10071,
+        10072,
+        10074,
+        10075,
+        10076
+      ],
+      "init_star": 1,
+      "is_hide": false
+    },
+    {
+      "id": 1008,
+      "name": "Nidalee",
+      "name_raw": "Nidalee",
+      "desc": "Ở hàng sau hỗ trợ. Triệu hồi báo vàng đến trợ chiến và hồi máu cho đồng đội.",
+      "skin_name": "Nidalee",
+      "text": "Để ta thử ngươi, miu~",
+      "card": [
+        "card_nidalee",
+        "card_nidalee02"
+      ],
+      "card_name": "heroname23",
+      "prop_type": 2,
+      "row_type": 3,
+      "main_skill": 10083,
+      "other_skills": [
+        10081,
+        10082,
+        10084,
+        10085,
+        10086
+      ],
+      "init_star": 2,
+      "is_hide": false
+    },
+    {
+      "id": 1009,
+      "name": "Brand",
+      "name_raw": "Brand",
+      "desc": "Hàng giữa - tấn công phép, dùng lửa tấn công địch, giỏi về gây sát thương AOE.",
+      "skin_name": "Brand",
+      "text": "Chào mừng bữa tiệc của lửa.",
+      "card": [
+        "card_brand01",
+        "card_brand02"
+      ],
+      "card_name": "heroname17",
+      "prop_type": 2,
+      "row_type": 2,
+      "main_skill": 10093,
+      "other_skills": [
+        10091,
+        10092,
+        10094,
+        10095,
+        10096
+      ],
+      "init_star": 2,
+      "is_hide": false
+    },
+    {
+      "id": 1010,
+      "name": "Aatrox",
+      "name_raw": "Aatrox",
+      "desc": "Hàng trước - tấn công vật lý, giỏi đột nhập vào trận địch, có thể hồi sinh 1 lần sau khi chết",
+      "skin_name": "Aatrox",
+      "text": "Chiến tranh chính là tốt nhất.",
+      "card": [
+        "card_aatrox01",
+        "card_aatrox02"
+      ],
+      "card_name": "heroname22",
+      "prop_type": 1,
+      "row_type": 1,
+      "main_skill": 10103,
+      "other_skills": [
+        10101,
+        10102,
+        10104,
+        10105,
+        10106
+      ],
+      "init_star": 1,
+      "is_hide": false
+    },
+    {
+      "id": 1011,
+      "name": "Lulu",
+      "name_raw": "Lulu",
+      "desc": "Ở hàng sau hỗ trợ. Tinh thông nhiều loại kỹ năng hỗ trợ giúp tăng thực lực của toàn đội.",
+      "skin_name": "Lulu",
+      "text": "Ha ha, biến chúng thành sóc.",
+      "card": [
+        "card_lulu",
+        "card_lulu02"
+      ],
+      "card_name": "heroname08",
+      "prop_type": 2,
+      "row_type": 3,
+      "main_skill": 10113,
+      "other_skills": [
+        10111,
+        10112,
+        10114,
+        10115,
+        10116
+      ],
+      "init_star": 3,
+      "is_hide": false
+    },
+    {
+      "id": 1012,
+      "name": "Lux",
+      "name_raw": "Lux",
+      "desc": "Hàng giữa - sát thương phép, dùng ánh sáng ma tấn công địch, phù hợp đảm nhiệm tấn công phép.",
+      "skin_name": "Lux",
+      "text": "Pháp điện tử, chuẩn bị",
+      "card": [
+        "card_lux",
+        "card_lux02"
+      ],
+      "card_name": "heroname10",
+      "prop_type": 2,
+      "row_type": 2,
+      "main_skill": 10123,
+      "other_skills": [
+        10121,
+        10122,
+        10124,
+        10125,
+        10126
+      ],
+      "init_star": 3,
+      "is_hide": false
+    },
+    {
+      "id": 1013,
+      "name": "Volibear",
+      "name_raw": "Volibear",
+      "desc": "Khả năng hồi phục và gây sát thương đều tốt. Phù hợp đứng ở hàng trước làm Giáp cho cả đội",
+      "skin_name": "Volibear",
+      "text": "Ý chí đã sôi sục.",
+      "card": [
+        "card_volibear",
+        "card_volibear02"
+      ],
+      "card_name": "heroname35",
+      "prop_type": 1,
+      "row_type": 1,
+      "main_skill": 10133,
+      "other_skills": [
+        10131,
+        10132,
+        10134,
+        10135,
+        10136
+      ],
+      "init_star": 3,
+      "is_hide": false
+    },
+    {
+      "id": 1014,
+      "name": "Udyr",
+      "name_raw": "Udyr",
+      "desc": "Hàng trước - tấn công vật lý, giỏi toàn diện, thân hình linh hoạt có thể liên tục tấn công địch.",
+      "skin_name": "Udyr",
+      "text": "Đừng nghĩ ta sẽ thương hại các ngươi.",
+      "card": [
+        "card_udyr",
+        "card_udyr02"
+      ],
+      "card_name": "heroname27",
+      "prop_type": 2,
+      "row_type": 1,
+      "main_skill": 10143,
+      "other_skills": [
+        10141,
+        10142,
+        10144,
+        10145,
+        10146
+      ],
+      "init_star": 2,
+      "is_hide": false
+    },
+    {
+      "id": 1015,
+      "name": "Teemo",
+      "name_raw": "Teemo",
+      "desc": "Hàng sau - tấn công phép, dùng thủ đoạn khiến kẻ địch trúng độc, né đòn giỏi.",
+      "skin_name": "Teemo",
+      "text": "Để ta điều tra thử.",
+      "card": [
+        "card_timo01",
+        "card_timo02"
+      ],
+      "card_name": "heroname04",
+      "prop_type": 2,
+      "row_type": 3,
+      "main_skill": 10153,
+      "other_skills": [
+        10151,
+        10152,
+        10154,
+        10155,
+        10156
+      ],
+      "init_star": 3,
+      "is_hide": false
+    },
+    {
+      "id": 1016,
+      "name": "Twitch",
+      "name_raw": "Twitch",
+      "desc": "Hàng sau - tấn công vật lý, tấn công kèm theo hiệu quả trúng độc, núp trong bóng tối đột kích địch",
+      "skin_name": "Twitch",
+      "text": "Ta tập kích từ trong tối.",
+      "card": [
+        "card_twitch01",
+        "card_twitch02"
+      ],
+      "card_name": "heroname18",
+      "prop_type": 1,
+      "row_type": 3,
+      "main_skill": 10163,
+      "other_skills": [
+        10161,
+        10162,
+        10164,
+        10165,
+        10166
+      ],
+      "init_star": 2,
+      "is_hide": false
+    },
+    {
+      "id": 1017,
+      "name": "Garen",
+      "name_raw": "Garen",
+      "desc": "Tướng phòng hàng trước, dùng thân hình cường tráng bảo vệ đồng đội, dùng thanh kiếm to trừng trị tà ác.",
+      "skin_name": "Garen",
+      "text": "Demacia!",
+      "card": [
+        "card_garen01",
+        "card_garen02"
+      ],
+      "card_name": "heroname29",
+      "prop_type": 1,
+      "row_type": 1,
+      "main_skill": 10173,
+      "other_skills": [
+        10171,
+        10172,
+        10174,
+        10175,
+        10176
+      ],
+      "init_star": 1,
+      "is_hide": false
+    },
+    {
+      "id": 1018,
+      "name": "Malphite",
+      "name_raw": "Malphite",
+      "desc": "Tướng phòng hàng trước, có năng lực không chế lớn mạnh, sức mạnh to lớn có thể làm tan nát tảng đá to.",
+      "skin_name": "Malphite",
+      "text": "Không ai có thể làm lung lay ta.",
+      "card": [
+        "card_malphite01",
+        "card_malphite02"
+      ],
+      "card_name": "heroname06",
+      "prop_type": 2,
+      "row_type": 1,
+      "main_skill": 10183,
+      "other_skills": [
+        10181,
+        10182,
+        10184,
+        10185,
+        10186
+      ],
+      "init_star": 3,
+      "is_hide": false
+    },
+    {
+      "id": 1019,
+      "name": "Alistar",
+      "name_raw": "Alistar",
+      "desc": "Tướng phòng hàng trước, có nhiều loại kỹ năng không chế, đặc biệt là khả năng phòng ngự vô cùng cao",
+      "skin_name": "Alistar",
+      "text": "Hất tung họ!",
+      "card": [
+        "card_alistar",
+        "card_alistar02"
+      ],
+      "card_name": "heroname19",
+      "prop_type": 2,
+      "row_type": 1,
+      "main_skill": 10193,
+      "other_skills": [
+        10191,
+        10192,
+        10194,
+        10195,
+        10196
+      ],
+      "init_star": 2,
+      "is_hide": false
+    },
+    {
+      "id": 1020,
+      "name": "Sivir",
+      "name_raw": "Sivir",
+      "desc": "Hàng sau - tấn công vật lý, ném bánh răng tấn công kẻ địch, có kỹ năng giúp tăng thuộc tính",
+      "skin_name": "Sivir",
+      "text": "Thời gian đi săn đã đến",
+      "card": [
+        "card_sivir01",
+        "card_sivir02"
+      ],
+      "card_name": "heroname34",
+      "prop_type": 1,
+      "row_type": 3,
+      "main_skill": 10203,
+      "other_skills": [
+        10201,
+        10202,
+        10204,
+        10205,
+        10206
+      ],
+      "init_star": 3,
+      "is_hide": false
+    },
+    {
+      "id": 1021,
+      "name": "Ziggs",
+      "name_raw": "Ziggs",
+      "desc": "Hàng giữa - tấn công phép, dùng bom tấn công địch, tung Siêu Bom Địa Ngục để hủy diệt chiến trường.",
+      "skin_name": "Ziggs",
+      "text": "Hãy nổ cho sướng nào.",
+      "card": [
+        "card_ziggs",
+        "card_ziggs02"
+      ],
+      "card_name": "heroname09",
+      "prop_type": 2,
+      "row_type": 2,
+      "main_skill": 10213,
+      "other_skills": [
+        10211,
+        10212,
+        10214,
+        10215,
+        10216
+      ],
+      "init_star": 1,
+      "is_hide": false
+    },
+    {
+      "id": 1022,
+      "name": "Thresh",
+      "name_raw": "Thresh",
+      "desc": "Ở hàng giữa hỗ trợ, có khả năng hồi máu, dùng linh hồn tăng hộ giáp và sát thương phép cho bản thân.",
+      "skin_name": "Thresh",
+      "text": "Của ta, của ta.",
+      "card": [
+        "card_thresh01",
+        "card_thresh02"
+      ],
+      "card_name": "heroname01",
+      "prop_type": 2,
+      "row_type": 2,
+      "main_skill": 10223,
+      "other_skills": [
+        10221,
+        10222,
+        10224,
+        10225,
+        10226
+      ],
+      "init_star": 3,
+      "is_hide": false
+    },
+    {
+      "id": 1023,
+      "name": "Nami",
+      "name_raw": "Nami",
+      "desc": "Hàng sau - tấn công phép, triệu hồi thủy triều trợ chiến, dùng bong bóng và nước tấn công và đánh bay kẻ địch.",
+      "skin_name": "Nami",
+      "text": "Đừng để Nidalee và Volibear đến gần",
+      "card": [
+        "card_nami",
+        "card_nami02"
+      ],
+      "card_name": "heroname31",
+      "prop_type": 2,
+      "row_type": 3,
+      "main_skill": 10233,
+      "other_skills": [
+        10231,
+        10232,
+        10234,
+        10235,
+        10236
+      ],
+      "init_star": 1,
+      "is_hide": false
+    },
+    {
+      "id": 1024,
+      "name": "Varus",
+      "name_raw": "Varus",
+      "desc": "Hàng sau - tấn công vật lý, xạ thủ đa tài, phù hợp vị trí tấn công chủ lực của cả đội",
+      "skin_name": "Varus",
+      "text": "Thần ân không còn nữa",
+      "card": [
+        "card_varus01",
+        "card_varus02"
+      ],
+      "card_name": "heroname36",
+      "prop_type": 1,
+      "row_type": 3,
+      "main_skill": 10243,
+      "other_skills": [
+        10241,
+        10242,
+        10244,
+        10245,
+        10246
+      ],
+      "init_star": 2,
+      "is_hide": false
+    },
+    {
+      "id": 1025,
+      "name": "Nocturne",
+      "name_raw": "Nocturne",
+      "desc": "Hàng trước - tấn công vật lý, trong bóng tối áp sát và tấn công quân địch.",
+      "skin_name": "Nocturne",
+      "text": "Bóng tối sẽ bao trùm lấy ngươi",
+      "card": [
+        "card_nocturne01",
+        "card_nocturne02"
+      ],
+      "card_name": "heroname12",
+      "prop_type": 1,
+      "row_type": 1,
+      "main_skill": 10253,
+      "other_skills": [
+        10251,
+        10252,
+        10254,
+        10255,
+        10256
+      ],
+      "init_star": 3,
+      "is_hide": false
+    },
+    {
+      "id": 1026,
+      "name": "Renekton",
+      "name_raw": "Renekton",
+      "desc": "Hàng trước - tấn công vật lý, có kỹ năng biến hình, có sức mạnh to lớn có thể tàn phá kẻ địch ở gần.",
+      "skin_name": "Renekton",
+      "text": "Nhà thông thái sa mạc",
+      "card": [
+        "card_renekton01",
+        "card_renekton02"
+      ],
+      "card_name": "heroname13",
+      "prop_type": 1,
+      "row_type": 1,
+      "main_skill": 10263,
+      "other_skills": [
+        10261,
+        10262,
+        10264,
+        10265,
+        10266
+      ],
+      "init_star": 3,
+      "is_hide": false
+    },
+    {
+      "id": 1027,
+      "name": "Cassiopeia",
+      "name_raw": "Cassiopeia",
+      "desc": "Hàng giữa - sát thương phép, tất cả kỹ năng đều gây ra sát thương phép, thi triển kỹ năng giúp hồi năng lượng.",
+      "skin_name": "Cassiopeia",
+      "text": "Để ta đến an ủi cho ngươi.",
+      "card": [
+        "card_cassiopeia01",
+        "card_cassiopeia02"
+      ],
+      "card_name": "heroname33",
+      "prop_type": 2,
+      "row_type": 2,
+      "main_skill": 10273,
+      "other_skills": [
+        10271,
+        10272,
+        10274,
+        10275,
+        10276
+      ],
+      "init_star": 2,
+      "is_hide": false
+    },
+    {
+      "id": 1028,
+      "name": "Fiddlesticks",
+      "name_raw": "Fiddlesticks",
+      "desc": "Hàng giữa - tấn công phép, liên tục hút máu của mục tiêu, có thể khiến kẻ địch trong phạm vi hoảng sợ và câm lặng",
+      "skin_name": "Fiddlesticks",
+      "text": "Xin tuân theo sai khiến của người.",
+      "card": [
+        "card_fiddlesticks01",
+        "card_fiddlesticks02"
+      ],
+      "card_name": "heroname32",
+      "prop_type": 2,
+      "row_type": 2,
+      "main_skill": 10283,
+      "other_skills": [
+        10281,
+        10282,
+        10284,
+        10285,
+        10286
+      ],
+      "init_star": 1,
+      "is_hide": false
+    },
+    {
+      "id": 1029,
+      "name": "Morgana",
+      "name_raw": "Morgana",
+      "desc": "Hàng giữa - tấn công phép, thiên về phép thuật, có thể dùng pháp thuật hút máu địch và hồi máu cho bản thân",
+      "skin_name": "Morgana",
+      "text": "Hãy tận hưởng sự đau đớn!",
+      "card": [
+        "card_morgana",
+        "card_morgana02"
+      ],
+      "card_name": "heroname14",
+      "prop_type": 2,
+      "row_type": 2,
+      "main_skill": 10293,
+      "other_skills": [
+        10291,
+        10292,
+        10294,
+        10295,
+        10296
+      ],
+      "init_star": 3,
+      "is_hide": false
+    },
+    {
+      "id": 1030,
+      "name": "Rumble",
+      "name_raw": "Rumble",
+      "desc": "Hàng trước - sát thương phép, điều khiển máy móc để chiến đấu, có thể gây sát thương cho 1 khu vực",
+      "skin_name": "Rumble",
+      "text": "Đừng để ta thất vọng!",
+      "card": [
+        "card_rumble",
+        "card_rumble02"
+      ],
+      "card_name": "heroname25",
+      "prop_type": 2,
+      "row_type": 1,
+      "main_skill": 10303,
+      "other_skills": [
+        10301,
+        10302,
+        10304,
+        10305,
+        10306
+      ],
+      "init_star": 2,
+      "is_hide": false
+    },
+    {
+      "id": 1031,
+      "name": "Taric",
+      "name_raw": "Taric",
+      "desc": "Ở hàng trước hỗ trợ, giỏi trợ giúp cho đồng đội, và có năng lực phòng ngự rất tốt",
+      "skin_name": "Taric",
+      "text": "Bảo thạch sẽ phát hào quang của nó.",
+      "card": [
+        "card_taric",
+        "card_taric02"
+      ],
+      "card_name": "heroname15",
+      "prop_type": 2,
+      "row_type": 1,
+      "main_skill": 10313,
+      "other_skills": [
+        10311,
+        10312,
+        10314,
+        10315,
+        10316
+      ],
+      "init_star": 2,
+      "is_hide": false
+    },
+    {
+      "id": 1032,
+      "name": "Trundle",
+      "name_raw": "Trundle",
+      "desc": "Hàng trước - tấn công vật lý, có năng lực hút máu khá tốt và có kỹ năng giúp tăng cao năng lực của bản thân.",
+      "skin_name": "Trundle",
+      "text": "Ta sẽ biến các ngươi thành xấu hơn ta, ha ha.",
+      "card": [
+        "card_trundle01",
+        "card_trundle02"
+      ],
+      "card_name": "heroname30",
+      "prop_type": 1,
+      "row_type": 1,
+      "main_skill": 10323,
+      "other_skills": [
+        10321,
+        10322,
+        10324,
+        10325,
+        10326
+      ],
+      "init_star": 1,
+      "is_hide": false
+    },
+    {
+      "id": 1033,
+      "name": "Amumu",
+      "name_raw": "Amumu",
+      "desc": "Tướng phòng hàng trước, sát thương pháp thuật khá tốt, có thể làm Giáp chống đỡ cho toàn đội.",
+      "skin_name": "Amumu",
+      "text": "Ta còn tưởng sẽ không ai chọn ta.",
+      "card": [
+        "card_amumu",
+        "card_amumu02"
+      ],
+      "card_name": "heroname26",
+      "prop_type": 2,
+      "row_type": 1,
+      "main_skill": 10333,
+      "other_skills": [
+        10331,
+        10332,
+        10334,
+        10335,
+        10336
+      ],
+      "init_star": 2,
+      "is_hide": false
+    },
+    {
+      "id": 1034,
+      "name": "Caitlyn",
+      "name_raw": "Caitlyn",
+      "desc": "Hàng sau - tấn công vật lý, là xạ thủ giỏi, thi triển kỹ năng Bách Phát Bách Trúng gây sát thương chí mạng.",
+      "skin_name": "Caitlyn",
+      "text": "Chuẩn bị chịu sự phán xét đi",
+      "card": [
+        "card_caitlyn",
+        "card_caitlyn02"
+      ],
+      "card_name": "heroname11",
+      "prop_type": 1,
+      "row_type": 3,
+      "main_skill": 10343,
+      "other_skills": [
+        10341,
+        10342,
+        10344,
+        10345,
+        10346
+      ],
+      "init_star": 3,
+      "is_hide": false
+    },
+    {
+      "id": 1035,
+      "name": "Ezreal",
+      "name_raw": "Ezreal",
+      "desc": "Hàng sau - tấn công vật lý, giỏi cả công kỹ năng và công thường, dùng mưa đạn tấn công toàn bộ địch.",
+      "skin_name": "Ezreal",
+      "text": "Hãy xem kỹ thuật đích thật.",
+      "card": [
+        "card_ezreal01",
+        "card_ezreal02"
+      ],
+      "card_name": "heroname05",
+      "prop_type": 1,
+      "row_type": 3,
+      "main_skill": 10353,
+      "other_skills": [
+        10351,
+        10352,
+        10354,
+        10355,
+        10356
+      ],
+      "init_star": 4,
+      "is_hide": false
+    },
+    {
+      "id": 1036,
+      "name": "Riven",
+      "name_raw": "Riven",
+      "desc": "Hàng trước - tấn công vật lý, nữ chiến sĩ toàn năng, làm tiên phong trong đội.",
+      "skin_name": "Riven",
+      "text": "Chém nát mơ màng!",
+      "card": [
+        "card_riven",
+        "card_riven02"
+      ],
+      "card_name": "heroname07",
+      "prop_type": 1,
+      "row_type": 1,
+      "main_skill": 10363,
+      "other_skills": [
+        10361,
+        10362,
+        10364,
+        10365,
+        10366
+      ],
+      "init_star": 3,
+      "is_hide": false
+    },
+    {
+      "id": 1037,
+      "name": "Zyra",
+      "name_raw": "Zyra",
+      "desc": "Hàng giữa - tấn công phép, dùng gai nhọn trêu đùa kẻ địch, dùng phép thuật gây sát thương nhiều phạm vi.",
+      "skin_name": "Zyra",
+      "text": "Gai sẽ chiếm lĩnh chỗ đó",
+      "card": [
+        "card_zyra",
+        "card_zyra02"
+      ],
+      "card_name": "heroname24",
+      "prop_type": 2,
+      "row_type": 2,
+      "main_skill": 10373,
+      "other_skills": [
+        10371,
+        10372,
+        10374,
+        10375,
+        10376
+      ],
+      "init_star": 2,
+      "is_hide": false
+    },
+    {
+      "id": 1038,
+      "name": "Xerath",
+      "name_raw": "Xerath",
+      "desc": "Hàng sau - tấn công phép, có năng lượng to mạnh, dùng nhiều kiểu kỹ xảo sát thương hủy diệt kẻ địch.",
+      "skin_name": "Xerath",
+      "text": "Đừng kì vọng vào các phong ấn này nữa.",
+      "card": [
+        "card_xerath01",
+        "card_xerath02"
+      ],
+      "card_name": "heroname38",
+      "prop_type": 2,
+      "row_type": 3,
+      "main_skill": 10383,
+      "other_skills": [
+        10381,
+        10382,
+        10384,
+        10385,
+        10386
+      ],
+      "init_star": 3,
+      "is_hide": false
+    },
+    {
+      "id": 1039,
+      "name": "Vayne",
+      "name_raw": "Vayne",
+      "desc": "Hàng sau - tấn công vật lý, Mũi Tên Bạc có sức phá hoại khổng lồ, đến thời điểm cực đỉnh còn giúp tăng cao lực chiến.",
+      "skin_name": "Vayne",
+      "text": "Hóa thành xác chết bóng đêm.",
+      "card": [
+        "card_vayne01",
+        "card_vayne02"
+      ],
+      "card_name": "heroname39",
+      "prop_type": 1,
+      "row_type": 3,
+      "main_skill": 10393,
+      "other_skills": [
+        10391,
+        10392,
+        10394,
+        10395,
+        10396
+      ],
+      "init_star": 4,
+      "is_hide": false
+    },
+    {
+      "id": 1040,
+      "name": "Swain",
+      "name_raw": "Swain",
+      "desc": "Hàng giữa - sát thương phép, dùng ma lực giam cầm kẻ địch, triệu hoán quạ tà hút HP kẻ địch trị liệu cho bản thân.",
+      "skin_name": "Swain",
+      "text": "Hứ hứ, giun.",
+      "card": [
+        "card_swain01",
+        "card_swain02"
+      ],
+      "card_name": "heroname40",
+      "prop_type": 2,
+      "row_type": 2,
+      "main_skill": 10403,
+      "other_skills": [
+        10401,
+        10402,
+        10404,
+        10405,
+        10406
+      ],
+      "init_star": 3,
+      "is_hide": false
+    },
+    {
+      "id": 1041,
+      "name": "Janna",
+      "name_raw": "Janna",
+      "desc": "Ở hàng sau hỗ trợ, hồi máu và chúc phúc đồng đội, điểu khiển bão táp hất tung kẻ địch.",
+      "skin_name": "Janna",
+      "text": "Múa theo gió",
+      "card": [
+        "card_janna01",
+        "card_janna02"
+      ],
+      "card_name": "heroname41",
+      "prop_type": 2,
+      "row_type": 3,
+      "main_skill": 10413,
+      "other_skills": [
+        10411,
+        10412,
+        10414,
+        10415,
+        10416
+      ],
+      "init_star": 3,
+      "is_hide": false
+    },
+    {
+      "id": 1042,
+      "name": "Yorick",
+      "name_raw": "Yorick",
+      "desc": "Hàng trước - tấn công vật lý, triệu hoán quỷ ma nuốt chửng kẻ địch, và dùng Điềm Báo Chết Chóc bảo vệ đồng đội yếu.",
+      "skin_name": "Yorick",
+      "text": "Đây sẽ là vụ làm ăn lớn.",
+      "card": [
+        "card_yorick01",
+        "card_yorick02"
+      ],
+      "card_name": "heroname42",
+      "prop_type": 1,
+      "row_type": 1,
+      "main_skill": 10423,
+      "other_skills": [
+        10421,
+        10422,
+        10424,
+        10425,
+        10426
+      ],
+      "init_star": 2,
+      "is_hide": false
+    },
+    {
+      "id": 1043,
+      "name": "Katarina",
+      "name_raw": "Katarina",
+      "desc": "Hàng trước - sát thương phép, tấn công quân địch trong chớp nhoáng bằng nhiều lưỡi đao sắc bén",
+      "skin_name": "Katarina",
+      "text": "Bạo lực là trên hết.",
+      "card": [
+        "card_katarina01",
+        "card_katarina02"
+      ],
+      "card_name": "heroname43",
+      "prop_type": 2,
+      "row_type": 1,
+      "main_skill": 10433,
+      "other_skills": [
+        10431,
+        10432,
+        10434,
+        10435,
+        10436
+      ],
+      "init_star": 4,
+      "is_hide": false
+    },
+    {
+      "id": 1044,
+      "name": "Jax",
+      "name_raw": "Jax",
+      "desc": "Hàng trước - tấn công vật lý, tấn công nhanh liên tục, phòng ngự có bài bản.",
+      "skin_name": "Jax",
+      "text": "Nào, đánh cho sướng nào!",
+      "card": [
+        "card_jax01",
+        "card_jax02"
+      ],
+      "card_name": "heroname44",
+      "prop_type": 1,
+      "row_type": 1,
+      "main_skill": 10443,
+      "other_skills": [
+        10441,
+        10442,
+        10444,
+        10445,
+        10446
+      ],
+      "init_star": 3,
+      "is_hide": false
+    },
+    {
+      "id": 1045,
+      "name": "Corki",
+      "name_raw": "Corki",
+      "desc": "Hàng sau - tấn công vật lý, có thể phóng ra những đầu đạn xuyên giáp ",
+      "skin_name": "Corki",
+      "text": "Quẩy lên nào!",
+      "card": [
+        "card_corki01",
+        "card_corki02"
+      ],
+      "card_name": "heroname45",
+      "prop_type": 1,
+      "row_type": 3,
+      "main_skill": 10453,
+      "other_skills": [
+        10451,
+        10452,
+        10454,
+        10455,
+        10456
+      ],
+      "init_star": 3,
+      "is_hide": false
+    },
+    {
+      "id": 1046,
+      "name": "Irelia",
+      "name_raw": "Irelia",
+      "desc": "Hàng trước - tấn công vật lý, miễn dịch với gây choáng, cách tấn công thiên biến vạn hóa.",
+      "skin_name": "Irelia",
+      "text": "Đúng! Sống là không chờ đợi!",
+      "card": [
+        "card_irelia01",
+        "card_irelia02"
+      ],
+      "card_name": "heroname46",
+      "prop_type": 1,
+      "row_type": 1,
+      "main_skill": 10463,
+      "other_skills": [
+        10461,
+        10462,
+        10464,
+        10465,
+        10466
+      ],
+      "init_star": 3,
+      "is_hide": false
+    },
+    {
+      "id": 1047,
+      "name": "Nasus",
+      "name_raw": "Nasus",
+      "desc": "Hàng trước - Tank. Ẩn chứa 1 sức mạnh to lớn có thể hạ gục bất kỳ kẻ địch nào.",
+      "skin_name": "Renekton",
+      "text": "Còn chờ gì nữa!!!",
+      "card": [
+        "card_nasus01",
+        "card_nasus02"
+      ],
+      "card_name": "heroname47",
+      "prop_type": 1,
+      "row_type": 1,
+      "main_skill": 10473,
+      "other_skills": [
+        10471,
+        10472,
+        10474,
+        10475,
+        10476
+      ],
+      "init_star": 3,
+      "is_hide": false
+    },
+    {
+      "id": 1048,
+      "name": "Miss Fortune",
+      "name_raw": "Miss Fortune",
+      "desc": "Hàng sau - tấn công vật lý đánh tan kẻ địch",
+      "skin_name": "Miss Fortune",
+      "text": "Nào ta cùng quẩy!",
+      "card": [
+        "card_fortune01",
+        "card_fortune02"
+      ],
+      "card_name": "heroname48",
+      "prop_type": 1,
+      "row_type": 3,
+      "main_skill": 10483,
+      "other_skills": [
+        10481,
+        10482,
+        10484,
+        10485,
+        10486
+      ],
+      "init_star": 3,
+      "is_hide": false
+    },
+    {
+      "id": 1049,
+      "name": "Gnar",
+      "name_raw": "Gnar",
+      "desc": "Hàng trước - tấn công vật lý, bắn ra những trái bóng sát thương kẻ địch.",
+      "skin_name": "Gnar",
+      "text": "Tên này lúc nào cũng khiến người khác phải bận tâm",
+      "card": [
+        "card_gnar01"
+      ],
+      "card_name": "heroname49",
+      "prop_type": 1,
+      "row_type": 1,
+      "main_skill": 10493,
+      "other_skills": [
+        10491,
+        10492,
+        10494,
+        10495,
+        10496
+      ],
+      "init_star": 4,
+      "is_hide": false
+    },
+    {
+      "id": 2201,
+      "name": "Bạch Nương Tử",
+      "name_raw": "青天白日娘",
+      "desc": "Hàng giữa - sát thương phép. Anh hùng phép toàn diện, biết sử dụng phép thuật hút máu cho bản thân",
+      "skin_name": "Bạch Nương Tử",
+      "text": "Xin lỗi anh đã sai!",
+      "card": [
+        "card_miss_morgana01"
+      ],
+      "card_name": "heroname2201",
+      "prop_type": 2,
+      "row_type": 2,
+      "main_skill": 22013,
+      "other_skills": [
+        22011,
+        22012,
+        22014,
+        22015,
+        22016
+      ],
+      "init_star": 3,
+      "is_hide": true
+    }
+  ],
+  "skills": {
+    "100": {
+      "id": 100,
+      "name": "",
+      "desc": "Noxus-Kỹ năng thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 2.0,
+      "cd": 2.0,
+      "no_upgrade": false
+    },
+    "101": {
+      "id": 101,
+      "name": "",
+      "desc": "Annie-Kỹ năng thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 2.0,
+      "cd": 2.0,
+      "no_upgrade": false
+    },
+    "102": {
+      "id": 102,
+      "name": "",
+      "desc": "",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 10.0,
+      "cd": 10.0,
+      "no_upgrade": false
+    },
+    "10011": {
+      "id": 10011,
+      "name": "Tấn công thường",
+      "desc": "Darius-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10012": {
+      "id": 10012,
+      "name": "Xuất Huyết",
+      "desc": "Mỗi lần tấn công thì sẽ có 1 khoảng thời gian khiến đối phương mất máu. \\nHiệu quả tối đa cộng dồn 5 lần",
+      "icon": "jineng_10012",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10013": {
+      "id": 10013,
+      "name": "Máy Chém Noxus",
+      "desc": "Nếu máu địch ít hơn 30% sẽ tạo ra sát thương vật lý cực lớn. /nNếu không chỉ tạo ra một ít sát thương",
+      "icon": "jineng_10013",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10014": {
+      "id": 10014,
+      "name": "Đánh Thọt",
+      "desc": "Đòn kế tiếp tấn công vào huyết mạch của địch khiến địch mất máu \\ntrong 1 khoảng thời gian",
+      "icon": "jineng_10014",
+      "skill_type": 2,
+      "init_cd": 8.0,
+      "cd": 8.0,
+      "no_upgrade": false
+    },
+    "10015": {
+      "id": 10015,
+      "name": "Tàn Sát",
+      "desc": "Gây ra sát thương vật lý cho tất cả quân địch xung quanh",
+      "icon": "jineng_10015",
+      "skill_type": 2,
+      "init_cd": 12.0,
+      "cd": 12.0,
+      "no_upgrade": false
+    },
+    "10016": {
+      "id": 10016,
+      "name": "Bắt Giữ",
+      "desc": "Trong 1 khoảng thời gian sẽ triệt tiêu 1 ít hộ giáp của địch",
+      "icon": "jineng_10016",
+      "skill_type": 2,
+      "init_cd": 13.0,
+      "cd": 13.0,
+      "no_upgrade": false
+    },
+    "10021": {
+      "id": 10021,
+      "name": "Tấn công thường",
+      "desc": "Annie-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10022": {
+      "id": 10022,
+      "name": "Hỏa Cuồng",
+      "desc": "Tấn công kỹ năng có tỷ lệ khiến địch choáng",
+      "icon": "jineng_10022",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10023": {
+      "id": 10023,
+      "name": "Triệu Hồi: Tibbers",
+      "desc": "Annie gọi chú gấu Tibber của mình ra gây sát thương phép trong phạm vi nhỏ",
+      "icon": "jineng_10023",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10024": {
+      "id": 10024,
+      "name": "Thiêu Cháy",
+      "desc": "Phóng lửa gây sát thương lên các mục tiêu trong phạm vi",
+      "icon": "jineng_10024",
+      "skill_type": 2,
+      "init_cd": 9.0,
+      "cd": 10.0,
+      "no_upgrade": false
+    },
+    "10025": {
+      "id": 10025,
+      "name": "Hỏa Cầu",
+      "desc": "Annie phóng cầu lửa thiêu cháy mục tiêu",
+      "icon": "jineng_10025",
+      "skill_type": 2,
+      "init_cd": 6.0,
+      "cd": 7.0,
+      "no_upgrade": false
+    },
+    "10026": {
+      "id": 10026,
+      "name": "Khiên Lửa",
+      "desc": "Gia tăng Giáp và Kháng Phép của Annie",
+      "icon": "jineng_10026",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10031": {
+      "id": 10031,
+      "name": "Tấn công thường",
+      "desc": "Syndra-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10032": {
+      "id": 10032,
+      "name": "Quét Tan Kẻ Yếu",
+      "desc": "Tấn công kỹ năng sẽ tạo thêm sát thương cho địch",
+      "icon": "jineng_10032",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10033": {
+      "id": 10033,
+      "name": "Bùng Nổ sức Mạnh",
+      "desc": "Syndra oanh tạc 1 tướng địch với tất cả những Quả Cầu Bóng Tối của cô.",
+      "icon": "jineng_10033",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10034": {
+      "id": 10034,
+      "name": "Quả Cầu Bóng Tối",
+      "desc": "Syndra tạo ra một Quả Cầu Bóng Tối gây sát thương phép lên 1 phạm vi nhỏ",
+      "icon": "jineng_10034",
+      "skill_type": 2,
+      "init_cd": 3.0,
+      "cd": 6.0,
+      "no_upgrade": false
+    },
+    "10035": {
+      "id": 10035,
+      "name": "Ý Lực",
+      "desc": "Syndra ném ra 1 Quả cầu Bóng Tối gây sát thương phép lên 1 phạm vi nhỏ",
+      "icon": "jineng_10035",
+      "skill_type": 2,
+      "init_cd": 9.33,
+      "cd": 9.0,
+      "no_upgrade": false
+    },
+    "10036": {
+      "id": 10036,
+      "name": "Tối Thượng",
+      "desc": "Syndra ném ra các Quả Cầu Bóng Tối và gây sát thương phép. \\nNạn nhân bị Quả Cầu Bóng Tối va phải sẽ bị choáng.",
+      "icon": "jineng_10036",
+      "skill_type": 2,
+      "init_cd": 12.66,
+      "cd": 11.0,
+      "no_upgrade": false
+    },
+    "10041": {
+      "id": 10041,
+      "name": "Tấn công thường",
+      "desc": "Ahri-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10042": {
+      "id": 10042,
+      "name": "Hút Hồn",
+      "desc": "Ahri sẽ được hồi máu nếu tấn công kỹ năng trúng địch",
+      "icon": "jineng_10042",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10043": {
+      "id": 10043,
+      "name": "Phi Hồ",
+      "desc": "Ahri lao về phía trước 3 lần và bắn ra các luồng sét sát thương 3 tướng \\ncạnh bên",
+      "icon": "jineng_10043",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10044": {
+      "id": 10044,
+      "name": "Quả Cầu Ma Thuật",
+      "desc": "Ahri phóng ra viên ngọc của mình và gây ra sát thương phép",
+      "icon": "jineng_10044",
+      "skill_type": 2,
+      "init_cd": 9.0,
+      "cd": 9.0,
+      "no_upgrade": false
+    },
+    "10045": {
+      "id": 10045,
+      "name": "Lửa Hồ Li",
+      "desc": "Ahri tung ra ba ngọn lửa hồ li gây ra sát thương phép lên mục tiêu phía trước",
+      "icon": "jineng_10045",
+      "skill_type": 2,
+      "init_cd": 6.0,
+      "cd": 8.0,
+      "no_upgrade": false
+    },
+    "10046": {
+      "id": 10046,
+      "name": "Hôn Gió",
+      "desc": "Ahri hôn gió gây sát thương và mê hoặc kẻ địch trúng phải",
+      "icon": "jineng_10046",
+      "skill_type": 2,
+      "init_cd": 15.0,
+      "cd": 12.0,
+      "no_upgrade": false
+    },
+    "10051": {
+      "id": 10051,
+      "name": "Tấn công thường",
+      "desc": "Soraka-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10052": {
+      "id": 10052,
+      "name": "Cứu Rỗi",
+      "desc": "Tăng hiệu quả hồi máu cho kỹ năng trị thương của Soraka",
+      "icon": "jineng_10052",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10053": {
+      "id": 10053,
+      "name": "Nguyện Ước",
+      "desc": "Soraka mang đến niềm hi vọng cho đồng đội \\nNgay lập tức hồi một lượng máu lớn cho bản thân và đồng đội",
+      "icon": "jineng_10053",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10054": {
+      "id": 10054,
+      "name": "Tinh Tú Hộ Mệnh",
+      "desc": "Soraka hồi máu và tăng giáp cho mục tiêu trong một thời gian ngắn.",
+      "icon": "jineng_10054",
+      "skill_type": 2,
+      "init_cd": 6.0,
+      "cd": 10.0,
+      "no_upgrade": false
+    },
+    "10055": {
+      "id": 10055,
+      "name": "Thẩm Thấu",
+      "desc": "Sát thương và làm câm lặng kẻ địch trong thời gian ngắn.",
+      "icon": "jineng_10055",
+      "skill_type": 2,
+      "init_cd": 11.83,
+      "cd": 7.0,
+      "no_upgrade": false
+    },
+    "10056": {
+      "id": 10056,
+      "name": "Sao Rơi",
+      "desc": "Một cơn mưa sao băng rơi từ bầu trời khiến tất cả kẻ địch xung quanh \\nchịu sát thương phép và bị giảm kháng phép tạm thời.",
+      "icon": "jineng_10056",
+      "skill_type": 2,
+      "init_cd": 14.66,
+      "cd": 12.0,
+      "no_upgrade": false
+    },
+    "10061": {
+      "id": 10061,
+      "name": "Tấn công thường",
+      "desc": "Karthus-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10062": {
+      "id": 10062,
+      "name": "Vong Hồn",
+      "desc": "Khi chết đi Karthus tiến vào trạng thái vong hồn cho phép hắn tiếp tục \\nchiến đấu",
+      "icon": "jineng_10062",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10063": {
+      "id": 10063,
+      "name": "Khúc Gọi Hồn",
+      "desc": "Karthus gây sát thương phép lên toàn quân địch",
+      "icon": "jineng_10063",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10064": {
+      "id": 10064,
+      "name": "Ô Uế",
+      "desc": "Karthus phóng chưởng sát thương phép lên tất cả kẻ địch trong phạm vi \\n(hiệu quả 3 lần)",
+      "icon": "jineng_10064",
+      "skill_type": 2,
+      "init_cd": 12.07,
+      "cd": 13.0,
+      "no_upgrade": false
+    },
+    "10065": {
+      "id": 10065,
+      "name": "Tàn Phá",
+      "desc": "Karthus phóng thích 1 phong ấn gây sát thương phép cực lớn lên mục tiêu",
+      "icon": "jineng_10065",
+      "skill_type": 2,
+      "init_cd": 6.0,
+      "cd": 8.0,
+      "no_upgrade": false
+    },
+    "10066": {
+      "id": 10066,
+      "name": "Bức Tường Đau Đớn",
+      "desc": "Karthus phóng chưởng làm giảm kháng phép mục tiêu",
+      "icon": "jineng_10066",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10071": {
+      "id": 10071,
+      "name": "Tấn công thường",
+      "desc": "Ashe-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10072": {
+      "id": 10072,
+      "name": "Tập Trung",
+      "desc": "Tăng tỷ lệ bạo kích cho tấn công thường",
+      "icon": "jineng_10072",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10073": {
+      "id": 10073,
+      "name": "Đại Băng Tiễn",
+      "desc": "Ashe bắn ra một mũi tên băng giá. \\nNếu bắn trúng tướng địch sẽ gây sát thương và làm choáng nạn nhân",
+      "icon": "jineng_10073",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10074": {
+      "id": 10074,
+      "name": "Thất Tiễn Xạ",
+      "desc": "Ashe bắn vài mũi tên thành hình nón gây tăng sát thương",
+      "icon": "jineng_10074",
+      "skill_type": 2,
+      "init_cd": 8.0,
+      "cd": 8.0,
+      "no_upgrade": false
+    },
+    "10075": {
+      "id": 10075,
+      "name": "Câm lặng",
+      "desc": "Khiến một vài mục tiêu rơi vào trạng thái câm lặng \\n(không thể thi triển kỹ năng có sát thương phép)",
+      "icon": "jineng_10075",
+      "skill_type": 2,
+      "init_cd": 8.0,
+      "cd": 8.0,
+      "no_upgrade": false
+    },
+    "10076": {
+      "id": 10076,
+      "name": "Băng Tiễn",
+      "desc": "Tăng lực tấn công cho toàn đội",
+      "icon": "jineng_10076",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10081": {
+      "id": 10081,
+      "name": "Tấn công thường",
+      "desc": "Nidalee-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10082": {
+      "id": 10082,
+      "name": "Rình Rập",
+      "desc": "Tăng tốc độ tấn công thường của Nidalee",
+      "icon": "jineng_10082",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10083": {
+      "id": 10083,
+      "name": "Lốt Báo",
+      "desc": "Nidalee triệu hồi 1 con báo giúp cô tấn công địch",
+      "icon": "jineng_10083",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10084": {
+      "id": 10084,
+      "name": "Sức Mạnh Hoang Dã / Vả",
+      "desc": "Nidalee triệu tập tinh linh của loài báo để hồi máu cho đồng đội",
+      "icon": "jineng_10084",
+      "skill_type": 2,
+      "init_cd": 12.0,
+      "cd": 12.0,
+      "no_upgrade": false
+    },
+    "10085": {
+      "id": 10085,
+      "name": "Phóng Lao / Cắn Xé",
+      "desc": "Nidalee phóng một mũi lao gai vào mục tiêu \\ngây sát thương cho nạn nhân trúng phải",
+      "icon": "jineng_10085",
+      "skill_type": 2,
+      "init_cd": 6.0,
+      "cd": 8.0,
+      "no_upgrade": false
+    },
+    "10086": {
+      "id": 10086,
+      "name": "Đặt Bẫy / Vồ",
+      "desc": "Giảm kháng phép và phòng ngự của toàn quân địch",
+      "icon": "jineng_10086",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10091": {
+      "id": 10091,
+      "name": "Tấn công thường",
+      "desc": "Brand-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10092": {
+      "id": 10092,
+      "name": "Bỏng",
+      "desc": "Các kỹ năng của Brand khiến mục tiêu bị bỏng \\ngây sát thương phép trong 1 khoảng thời gian",
+      "icon": "jineng_10092",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10093": {
+      "id": 10093,
+      "name": "Bão Lửa",
+      "desc": "Brand phóng ra một chùm lửa xoắn ốc \\ngây sát thương phép mỗi lần nảy lên các mục tiêu",
+      "icon": "jineng_10093",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10094": {
+      "id": 10094,
+      "name": "Bùng Cháy",
+      "desc": "Brand thiêu cháy mục tiêu và gây sát thương phép lên 1 phạm vi nhỏ",
+      "icon": "jineng_10094",
+      "skill_type": 2,
+      "init_cd": 6.0,
+      "cd": 7.0,
+      "no_upgrade": false
+    },
+    "10095": {
+      "id": 10095,
+      "name": "Vệt Lửa",
+      "desc": "Brand phóng quả cầu lửa gây sát thương phép cho mục tiêu",
+      "icon": "jineng_10095",
+      "skill_type": 2,
+      "init_cd": 9.0,
+      "cd": 10.0,
+      "no_upgrade": false
+    },
+    "10096": {
+      "id": 10096,
+      "name": "Cột Lửa",
+      "desc": "Brand tạo ra một cột lửa và gây sát thương phép lên kẻ địch \\ntrong vùng ảnh hưởng",
+      "icon": "jineng_10096",
+      "skill_type": 2,
+      "init_cd": 13.0,
+      "cd": 12.0,
+      "no_upgrade": false
+    },
+    "10101": {
+      "id": 10101,
+      "name": "Tấn công thường",
+      "desc": "Aatrox-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10102": {
+      "id": 10102,
+      "name": "Bể Máu",
+      "desc": "Aatrox sẽ có 1 lần hồi sinh sau khi chết",
+      "icon": "jineng_10102",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10103": {
+      "id": 10103,
+      "name": "Tuyệt Diệt",
+      "desc": "Aatrox hút máu và gây sát thương lên quân địch \\nđồng thời Aatrox được tăng cao tốc độ đánh và lực tấn công",
+      "icon": "jineng_10103",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10104": {
+      "id": 10104,
+      "name": "Khát Máu / Nợ Máu",
+      "desc": "Aatrox sẽ gây thêm sát thương cho kẻ đánh trúng \\nnhưng cái giá phải trả là sử dụng máu của chính hắn",
+      "icon": "jineng_10104",
+      "skill_type": 2,
+      "init_cd": 8.0,
+      "cd": 8.0,
+      "no_upgrade": false
+    },
+    "10105": {
+      "id": 10105,
+      "name": "Lưỡi Gươm Đọa Đày",
+      "desc": "Aatrox phóng thích kiếm khí gây sát thương lên tất cả kẻ địch trúng phải",
+      "icon": "jineng_10105",
+      "skill_type": 2,
+      "init_cd": 10.0,
+      "cd": 10.0,
+      "no_upgrade": false
+    },
+    "10106": {
+      "id": 10106,
+      "name": "Không Kích Hắc Ám",
+      "desc": "Aatrox bay lên rồi dậm xuống tại vị trí đã chọn \\n gây sát thương và hất những kẻ địch cạnh bên",
+      "icon": "jineng_10106",
+      "skill_type": 2,
+      "init_cd": 12.0,
+      "cd": 12.0,
+      "no_upgrade": false
+    },
+    "10111": {
+      "id": 10111,
+      "name": "Tấn công thường",
+      "desc": "Lulu-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10112": {
+      "id": 10112,
+      "name": "Bạn Đồng Hành Pix",
+      "desc": "Pix là một tinh linh đồng hành cùng Lulu \\nPix sẽ bắn ra những tia lửa ma thuật vào các mục tiêu Lulu tấn công",
+      "icon": "jineng_10112",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10113": {
+      "id": 10113,
+      "name": "Khổng Lồ Hóa",
+      "desc": "Lulu hóa lớn một đồng minh và tăng cho mục tiêu một lượng máu lớn",
+      "icon": "jineng_10113",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10114": {
+      "id": 10114,
+      "name": "Biến Hóa",
+      "desc": "Biến 1 tướng địch thành động vật khiến hắn không thể tấn công \\nhoặc thi triển kỹ năng",
+      "icon": "jineng_10114",
+      "skill_type": 2,
+      "init_cd": 6.0,
+      "cd": 8.0,
+      "no_upgrade": false
+    },
+    "10115": {
+      "id": 10115,
+      "name": "Ngọn Thương Ánh Sáng",
+      "desc": "Pix và Lulu thay nhau bắn các tia chớp sát thương kẻ địch trúng phải",
+      "icon": "jineng_10115",
+      "skill_type": 2,
+      "init_cd": 11.87,
+      "cd": 10.0,
+      "no_upgrade": false
+    },
+    "10116": {
+      "id": 10116,
+      "name": "Giúp Nào Pix!",
+      "desc": "Tăng lực tấn công cho toàn quân ta",
+      "icon": "jineng_10116",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10121": {
+      "id": 10121,
+      "name": "Tấn công thường",
+      "desc": "Lux-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10122": {
+      "id": 10122,
+      "name": "Soi Rọi",
+      "desc": "Thêm sát thương phép cho mỗi lần thi triển kỹ năng",
+      "icon": "jineng_10122",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10123": {
+      "id": 10123,
+      "name": "Cầu Vồng Tối Thượng",
+      "desc": "Sau khi tích tụ năng lượng Lux bắn một dải sáng gây sát thương tất cả \\nmục tiêu trong vùng ảnh hưởng",
+      "icon": "jineng_10123",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10124": {
+      "id": 10124,
+      "name": "Khóa Ánh Sáng",
+      "desc": "Lux phóng 1 quả cầu ánh sáng làm trói chân và gây sát thương mục tiêu",
+      "icon": "jineng_10124",
+      "skill_type": 2,
+      "init_cd": 6.0,
+      "cd": 10.0,
+      "no_upgrade": false
+    },
+    "10125": {
+      "id": 10125,
+      "name": "Quả Cầu Ánh Sáng",
+      "desc": "Bắn 1 vòng xoáy năng lượng sát thương mục tiêu trong phạm vi",
+      "icon": "jineng_10125",
+      "skill_type": 2,
+      "init_cd": 12.0,
+      "cd": 12.0,
+      "no_upgrade": false
+    },
+    "10126": {
+      "id": 10126,
+      "name": "Lăng Kính Phòng Hộ",
+      "desc": "Tăng phòng phép và phòng vật lý cho toàn quân",
+      "icon": "jineng_10126",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10131": {
+      "id": 10131,
+      "name": "Tấn công thường",
+      "desc": "Volibear-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10132": {
+      "id": 10132,
+      "name": "Đứa Con Của Bão",
+      "desc": "Tăng cao thuộc tính hồi máu của Volibear",
+      "icon": "jineng_10132",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10133": {
+      "id": 10133,
+      "name": "Vuốt Sấm Sét",
+      "desc": "Volibear tập trung sức mạnh của những cơn giông tố \\nphóng sấm sét và gây sát thương lên cả những kẻ địch cạnh bên mục tiêu",
+      "icon": "jineng_10133",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10134": {
+      "id": 10134,
+      "name": "Nổi Điên",
+      "desc": "Volibear gầm lên và gây sát thương vật lý lên kẻ địch xung quanh",
+      "icon": "jineng_10134",
+      "skill_type": 2,
+      "init_cd": 9.0,
+      "cd": 9.0,
+      "no_upgrade": false
+    },
+    "10135": {
+      "id": 10135,
+      "name": "Truy Kích",
+      "desc": "Gia tăng tốc độ di chuyển khi truy kích đối phương \\nvà kẻ địch bị tấn công sẽ bị hất văng lên",
+      "icon": "jineng_10135",
+      "skill_type": 2,
+      "init_cd": 8.0,
+      "cd": 14.0,
+      "no_upgrade": false
+    },
+    "10136": {
+      "id": 10136,
+      "name": "Sấm Gầm",
+      "desc": "Tấn công thường sẽ giúp tăng thêm tốc độ cho Volibear",
+      "icon": "jineng_10136",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10141": {
+      "id": 10141,
+      "name": "Tấn công thường",
+      "desc": "Udyr-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10142": {
+      "id": 10142,
+      "name": "Sự Linh Hoạt Của Khỉ",
+      "desc": "Mỗi lần sử dụng kỹ năng sẽ tăng tốc độ tấn công cho Udyr \\n(có thể cộng dồn 3 lần)",
+      "icon": "jineng_10142",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10143": {
+      "id": 10143,
+      "name": "Võ Gấu",
+      "desc": "Udyr gây sát thương và làm choáng địch",
+      "icon": "jineng_10143",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10144": {
+      "id": 10144,
+      "name": "Võ Phượng Hoàng",
+      "desc": "Udyr phóng ra các luồng sóng lửa gây sát thương lên kẻ địch xung quanh",
+      "icon": "jineng_10144",
+      "skill_type": 2,
+      "init_cd": 6.0,
+      "cd": 8.0,
+      "no_upgrade": false
+    },
+    "10145": {
+      "id": 10145,
+      "name": "Võ Hổ",
+      "desc": "Udyr tăng cao tốc độ tấn công và sức mạnh trong thời gian ngắn",
+      "icon": "jineng_10145",
+      "skill_type": 2,
+      "init_cd": 9.87,
+      "cd": 16.0,
+      "no_upgrade": false
+    },
+    "10146": {
+      "id": 10146,
+      "name": "Võ Rùa",
+      "desc": "Udyr hồi máu trong thời gian ngắn",
+      "icon": "jineng_10146",
+      "skill_type": 2,
+      "init_cd": 15.87,
+      "cd": 22.0,
+      "no_upgrade": false
+    },
+    "10151": {
+      "id": 10151,
+      "name": "Tấn công thường",
+      "desc": "Teemo-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10152": {
+      "id": 10152,
+      "name": "Ngụy Trang",
+      "desc": "Khả năng tàng hình trong trạng thái đứng yên giúp Teemo tăng né đòn",
+      "icon": "jineng_10152",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10153": {
+      "id": 10153,
+      "name": "Bẫy Độc Noxus",
+      "desc": "Nấm độc bộc phát sát thương toàn quân địch",
+      "icon": "jineng_10153",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10154": {
+      "id": 10154,
+      "name": "Bắn Độc",
+      "desc": "Mỗi đòn đánh của Teemo sẽ làm mục tiêu nhiễm độc \\nvà chịu sát thương liên tiếp trong 4 giây",
+      "icon": "jineng_10154",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10155": {
+      "id": 10155,
+      "name": "Phi Tiêu Mù",
+      "desc": "Gây sát thương lên mục tiêu đồng thời khiến nạn nhân bị mù trong thời gian ngắn",
+      "icon": "jineng_10155",
+      "skill_type": 2,
+      "init_cd": 6.0,
+      "cd": 10.0,
+      "no_upgrade": false
+    },
+    "10156": {
+      "id": 10156,
+      "name": "Chạy Lẹ",
+      "desc": "Teemo tăng tốc độ né đòn của bản thân ",
+      "icon": "jineng_10156",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10161": {
+      "id": 10161,
+      "name": "Tấn công thường",
+      "desc": "Twitch-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10162": {
+      "id": 10162,
+      "name": "Độc Chết Người",
+      "desc": "Twitch tấn công thường khiến mục tiêu bị trúng độc \\nvà phải chịu sát thương mỗi giây (tối đa cộng dồn 6 lần)",
+      "icon": "jineng_10162",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10163": {
+      "id": 10163,
+      "name": "Chuột Chít Chíu Chíu",
+      "desc": "Twitch nhắm mắt lại rồi bắn nỏ liên tục \\n gây những cú bắn sát thương cực lớn lên mục tiêu",
+      "icon": "jineng_10163",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10164": {
+      "id": 10164,
+      "name": "Bắn Độc",
+      "desc": "Twitch khởi động chất độc trên người khiến độc gây sát thương lớn cho mục tiêu",
+      "icon": "jineng_10164",
+      "skill_type": 2,
+      "init_cd": 8.0,
+      "cd": 8.0,
+      "no_upgrade": false
+    },
+    "10165": {
+      "id": 10165,
+      "name": "Độc Suy Nhược",
+      "desc": "Twitch quẳng độc gây nổ trong một khu vực khiến mục tiêu trong \\nphạm vi chịu sát thương và thi triển độc tố 2 tầng tử vong",
+      "icon": "jineng_10165",
+      "skill_type": 2,
+      "init_cd": 9.0,
+      "cd": 9.0,
+      "no_upgrade": false
+    },
+    "10166": {
+      "id": 10166,
+      "name": "Mai Phục",
+      "desc": "Tăng tốc độ di chuyển",
+      "icon": "jineng_10166",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10171": {
+      "id": 10171,
+      "name": "Tấn công thường",
+      "desc": "Garen-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10172": {
+      "id": 10172,
+      "name": "Bền Bỉ",
+      "desc": "Thuộc tính hồi máu của Garen tăng cao",
+      "icon": "jineng_10172",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10173": {
+      "id": 10173,
+      "name": "Công Lí Demacia",
+      "desc": "Garen kêu gọi sức mạnh của Demacia giúp tung ra đòn kết liễu tướng đối phương",
+      "icon": "jineng_10173",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10174": {
+      "id": 10174,
+      "name": "Phán Quyết",
+      "desc": "Garen thực hiện một vũ điệu tử thần bằng thanh kiếm của mình \\nđồng thời gây sát thương lên mục tiêu xung quanh",
+      "icon": "jineng_10174",
+      "skill_type": 2,
+      "init_cd": 12.0,
+      "cd": 12.0,
+      "no_upgrade": false
+    },
+    "10175": {
+      "id": 10175,
+      "name": "Đòn Quyết Định",
+      "desc": "Garen bộc phá gây thêm sát thương và làm câm lặng nạn nhân",
+      "icon": "jineng_10175",
+      "skill_type": 2,
+      "init_cd": 8.0,
+      "cd": 8.0,
+      "no_upgrade": false
+    },
+    "10176": {
+      "id": 10176,
+      "name": "Lòng Dũng Cảm",
+      "desc": "Garen được tự tăng Giáp và Kháng Phép",
+      "icon": "jineng_10176",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10181": {
+      "id": 10181,
+      "name": "Tấn công thường",
+      "desc": "Malphite-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10182": {
+      "id": 10182,
+      "name": "Giáp Hoa Cương",
+      "desc": "Malphite được tăng giới hạn máu",
+      "icon": "jineng_10182",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10183": {
+      "id": 10183,
+      "name": "Không Thể Cản Phá",
+      "desc": "Malphite lao đến một vị trí gây ra sát thương phép \\nvà làm choáng những kẻ địch trong vùng ảnh hưởng",
+      "icon": "jineng_10183",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10184": {
+      "id": 10184,
+      "name": "Nắm Đấm Dung Nham",
+      "desc": "Malphite kích hoạt Nắm Đấm Dung Nham tăng mạnh chỉ số giáp \\nvà sát thương vật lí trong 1 khoảng thời gian ngắn",
+      "icon": "jineng_10184",
+      "skill_type": 2,
+      "init_cd": 3.0,
+      "cd": 8.0,
+      "no_upgrade": false
+    },
+    "10185": {
+      "id": 10185,
+      "name": "Dậm Đất",
+      "desc": "Malphite đập mạnh xuống mặt đất tạo một vụ chấn động \\ngây một lượng sát thương lên kẻ địch",
+      "icon": "jineng_10185",
+      "skill_type": 2,
+      "init_cd": 9.5,
+      "cd": 7.0,
+      "no_upgrade": false
+    },
+    "10186": {
+      "id": 10186,
+      "name": "Mảnh Vỡ Địa Chấn",
+      "desc": "Malphite sử dụng phép thuật nguyên thủy bắn một mảnh vỡ mặt đất \\nđể gây sát thương lên kẻ địch",
+      "icon": "jineng_10186",
+      "skill_type": 2,
+      "init_cd": 13.0,
+      "cd": 9.0,
+      "no_upgrade": false
+    },
+    "10191": {
+      "id": 10191,
+      "name": "Tấn công thường",
+      "desc": "Alistar-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10192": {
+      "id": 10192,
+      "name": "Giày Xéo",
+      "desc": "Mỗi lần sử dụng kỹ năng sẽ sản sinh thêm sát thương",
+      "icon": "jineng_10192",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10193": {
+      "id": 10193,
+      "name": "Nghiền Nát",
+      "desc": "Alistar dậm xuống đất gây sát thương phép lên tất cả kẻ địch xung quanh \\nvà hất chúng lên không trung khiến chúng bị choáng",
+      "icon": "jineng_10193",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10194": {
+      "id": 10194,
+      "name": "Bò Húc",
+      "desc": "Alistar húc mục tiêu gây sát thương và hất văng nạn nhân đi ",
+      "icon": "jineng_10194",
+      "skill_type": 2,
+      "init_cd": 10.0,
+      "cd": 16.0,
+      "no_upgrade": false
+    },
+    "10195": {
+      "id": 10195,
+      "name": "Tiếng Gầm Chiến Thắng",
+      "desc": "Alistar gầm lên tiếng thét uy lực rồi hồi máu cho bản thân và đồng đội xung quanh",
+      "icon": "jineng_10195",
+      "skill_type": 2,
+      "init_cd": 6.0,
+      "cd": 7.0,
+      "no_upgrade": false
+    },
+    "10196": {
+      "id": 10196,
+      "name": "Bất Khuất",
+      "desc": "Tăng tấn công; hộ giáp và kháng phép",
+      "icon": "jineng_10196",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10201": {
+      "id": 10201,
+      "name": "Tấn công thường",
+      "desc": "Sivir-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10202": {
+      "id": 10202,
+      "name": "Bước Chân Uyển Chuyển",
+      "desc": "Sivir đươc tăng thêm lực tấn công",
+      "icon": "jineng_10202",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10203": {
+      "id": 10203,
+      "name": "Bu-mê-răng",
+      "desc": "Sivir ném vũ khí của mình như boomerang do đó gây sát thương 2 lần cho kẻ địch",
+      "icon": "jineng_10203",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10204": {
+      "id": 10204,
+      "name": "Khiên Chống Phép",
+      "desc": "Tạo ra một lớp bảo vệ ma thuật có thể chặn tấn công của kẻ địch lên Sivir",
+      "icon": "jineng_10204",
+      "skill_type": 2,
+      "init_cd": 12.0,
+      "cd": 12.0,
+      "no_upgrade": false
+    },
+    "10205": {
+      "id": 10205,
+      "name": "Nảy Bật",
+      "desc": "Mỗi cú đánh của Sivir sẽ nảy giữa các mục tiêu. Sát thương gây ra giảm dần đi \\ntheo mỗi đơn vị trúng đòn",
+      "icon": "jineng_10205",
+      "skill_type": 2,
+      "init_cd": 9.0,
+      "cd": 9.0,
+      "no_upgrade": false
+    },
+    "10206": {
+      "id": 10206,
+      "name": "Săn Đuổi",
+      "desc": "Sivir dẫn đồng đội lao vào chiến trường và tăng cho họ lực tấn công",
+      "icon": "jineng_10206",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10211": {
+      "id": 10211,
+      "name": "Tấn công thường",
+      "desc": "Ziggs-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10212": {
+      "id": 10212,
+      "name": "Gây Cấn",
+      "desc": "Tấn công thường sẽ gây thêm sát thương phép thuật",
+      "icon": "jineng_10212",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10213": {
+      "id": 10213,
+      "name": "Siêu Bom Địa Ngục",
+      "desc": "Ziggs triển khai vũ khí tối thượng của mình - Siêu Bom Địa Ngục \\nrồi ném đi một khoảng cách cực xa. Sát thương toàn quân địch",
+      "icon": "jineng_10213",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10214": {
+      "id": 10214,
+      "name": "Bom Nảy",
+      "desc": "Ziggs quẳng ra một trái bom nảy gây sát thương phép",
+      "icon": "jineng_10214",
+      "skill_type": 2,
+      "init_cd": 6.0,
+      "cd": 7.0,
+      "no_upgrade": false
+    },
+    "10215": {
+      "id": 10215,
+      "name": "Gói Chất Nổ",
+      "desc": "Ziggs quẳng ra quả mìn phát nổ gây sát thương phép",
+      "icon": "jineng_10215",
+      "skill_type": 2,
+      "init_cd": 7.1,
+      "cd": 9.0,
+      "no_upgrade": false
+    },
+    "10216": {
+      "id": 10216,
+      "name": "Bãi Mìn",
+      "desc": "Tăng sát thương kỹ năng",
+      "icon": "jineng_10216",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10221": {
+      "id": 10221,
+      "name": "Tấn công thường",
+      "desc": "Thresh-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.1,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10222": {
+      "id": 10222,
+      "name": "Đọa Đầy",
+      "desc": "Giáp và sát thương phép sẽ tăng dựa trên cấp",
+      "icon": "jineng_10222",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10223": {
+      "id": 10223,
+      "name": "Án Tử",
+      "desc": "Trói chặt 1 mục tiêu rồi gây sát thương cực lớn lên mục tiêu ",
+      "icon": "jineng_10223",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10224": {
+      "id": 10224,
+      "name": "Con Đường Tăm Tối",
+      "desc": "Thresh quẳng ra 1 cái lồng đèn giúp hồi máu cho đồng đội xung quanh",
+      "icon": "jineng_10224",
+      "skill_type": 2,
+      "init_cd": 9.0,
+      "cd": 9.0,
+      "no_upgrade": false
+    },
+    "10225": {
+      "id": 10225,
+      "name": "Lưỡi Hái Xoáy",
+      "desc": "Xoáy xiềng xích sát thương kẻ địch trong phạm vi nhỏ",
+      "icon": "jineng_10225",
+      "skill_type": 2,
+      "init_cd": 12.5,
+      "cd": 11.0,
+      "no_upgrade": false
+    },
+    "10226": {
+      "id": 10226,
+      "name": "Đóng Hộp",
+      "desc": "Giảm kháng phép của mục tiêu",
+      "icon": "jineng_10226",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10231": {
+      "id": 10231,
+      "name": "Tấn công thường",
+      "desc": "Nami-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10232": {
+      "id": 10232,
+      "name": "Dậy Sóng",
+      "desc": "Tấn công kỹ năng đều tăng năng lượng cho bản thân",
+      "icon": "jineng_10232",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10233": {
+      "id": 10233,
+      "name": "Sóng Thần",
+      "desc": "Tạo ra một cơn Sóng Thần khổng lồ hất văng kẻ địch; làm chậm \\nvà sát thương các kẻ địch trúng phải",
+      "icon": "jineng_10233",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10234": {
+      "id": 10234,
+      "name": "Thủy Triều",
+      "desc": "Phóng ra một luồng nước nảy giữa kẻ địch \\nvà gây ra sát thương phép lên kẻ địch",
+      "icon": "jineng_10234",
+      "skill_type": 2,
+      "init_cd": 6.0,
+      "cd": 8.0,
+      "no_upgrade": false
+    },
+    "10235": {
+      "id": 10235,
+      "name": "Thủy Ngục",
+      "desc": "Bắn một cái bong bóng khổng lồ vào điểm đã chọn. \\nGây sát thương và đánh bay nạn nhân",
+      "icon": "jineng_10235",
+      "skill_type": 2,
+      "init_cd": 9.33,
+      "cd": 10.0,
+      "no_upgrade": false
+    },
+    "10236": {
+      "id": 10236,
+      "name": "Ước Nguyện Tiên Cá",
+      "desc": "Tăng sát thương phép cho toàn quân",
+      "icon": "jineng_10236",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10241": {
+      "id": 10241,
+      "name": "Tấn công thường",
+      "desc": "Varus-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10242": {
+      "id": 10242,
+      "name": "Sức Mạnh Báo Thù",
+      "desc": "Tăng tốc độ tấn công",
+      "icon": "jineng_10242",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10243": {
+      "id": 10243,
+      "name": "Mũi Tên Xuyên Phá",
+      "desc": "Varus dồn sức bắn ra một mũi tên cực mạnh với sát thương cao",
+      "icon": "jineng_10243",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10244": {
+      "id": 10244,
+      "name": "Sợi Xích Tội Lỗi",
+      "desc": "Gây ra sát thương phép và làm đối phương choáng",
+      "icon": "jineng_10244",
+      "skill_type": 2,
+      "init_cd": 12.0,
+      "cd": 12.0,
+      "no_upgrade": false
+    },
+    "10245": {
+      "id": 10245,
+      "name": "Mưa Tên",
+      "desc": "Varus bắn ra một làn mưa tên gây sát thương cho địch",
+      "icon": "jineng_10245",
+      "skill_type": 2,
+      "init_cd": 8.0,
+      "cd": 8.0,
+      "no_upgrade": false
+    },
+    "10246": {
+      "id": 10246,
+      "name": "Tên Độc",
+      "desc": "Tấn công thường sẽ gây thêm sát thương",
+      "icon": "jineng_10246",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10251": {
+      "id": 10251,
+      "name": "Tấn công thường",
+      "desc": "Nocturne-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10252": {
+      "id": 10252,
+      "name": "Lưỡi Dao Bóng Tối",
+      "desc": "Noc được trang bị thuộc tính hút máu",
+      "icon": "jineng_10252",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10253": {
+      "id": 10253,
+      "name": "Hoang Tưởng",
+      "desc": "Noc làm choáng toàn quân địch và sát thương 1 tướng địch ",
+      "icon": "jineng_10253",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10254": {
+      "id": 10254,
+      "name": "Hoàng Hôn Buông Xuống",
+      "desc": "Nocturne phóng ra một thanh gươm bóng tối gây sát thương theo đường thẳng",
+      "icon": "jineng_10254",
+      "skill_type": 2,
+      "init_cd": 12.0,
+      "cd": 12.0,
+      "no_upgrade": false
+    },
+    "10255": {
+      "id": 10255,
+      "name": "Nỗi Kinh Hoàng Tột Độ",
+      "desc": "Nocturne tạo ra 1 cơn ác mộng rồi tiếp tục sát thương mục tiêu",
+      "icon": "jineng_10255",
+      "skill_type": 2,
+      "init_cd": 9.0,
+      "cd": 9.0,
+      "no_upgrade": false
+    },
+    "10256": {
+      "id": 10256,
+      "name": "Bóng Đen Bao Phủ",
+      "desc": "Tăng kháng phép",
+      "icon": "jineng_10256",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10261": {
+      "id": 10261,
+      "name": "Tấn công thường",
+      "desc": "Renekton-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10262": {
+      "id": 10262,
+      "name": "Đế Chế Cuồng Nộ",
+      "desc": "Renekton được tăng tỷ lệ bạo kích",
+      "icon": "jineng_10262",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10263": {
+      "id": 10263,
+      "name": "Thần Cá Sấu",
+      "desc": "Renekton hóa thành khổng lồ; tăng thêm máu \\nvà gây sát thương lên các kẻ địch quanh",
+      "icon": "jineng_10263",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10264": {
+      "id": 10264,
+      "name": "Kẻ Săn Mồi Tàn Nhẫn",
+      "desc": "Renekton chém vào mục tiêu 2 nhát \\n gây sát thương vật lí mức độ vừa phải và làm choáng",
+      "icon": "jineng_10264",
+      "skill_type": 2,
+      "init_cd": 7.0,
+      "cd": 7.0,
+      "no_upgrade": false
+    },
+    "10265": {
+      "id": 10265,
+      "name": "Vũ Điệu Cá Sấu",
+      "desc": "Renekton vung vũ khí của hắn gây sát thương vật lí \\nmức độ vừa phải vào các mục tiêu xung quanh",
+      "icon": "jineng_10265",
+      "skill_type": 2,
+      "init_cd": 10.0,
+      "cd": 10.0,
+      "no_upgrade": false
+    },
+    "10266": {
+      "id": 10266,
+      "name": "Cắt và Xắt",
+      "desc": "Renekton lao tới tấn công và làm giảm phòng ngự của mục tiêu",
+      "icon": "jineng_10266",
+      "skill_type": 2,
+      "init_cd": 12.0,
+      "cd": 12.0,
+      "no_upgrade": false
+    },
+    "10271": {
+      "id": 10271,
+      "name": "Tấn công thường",
+      "desc": "Cassiopeia-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10272": {
+      "id": 10272,
+      "name": "Nhịp Điệu Tử Thần",
+      "desc": "Mỗi lần thi triển kỹ năng đều giúp tăng thêm năng lượng",
+      "icon": "jineng_10272",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10273": {
+      "id": 10273,
+      "name": "Hóa Đá",
+      "desc": "Cassiopeia phóng thích 1 vòng xoáy ma thuật từ đôi mắt \\nkhiến hóa đá kẻ địch trong phạm vi",
+      "icon": "jineng_10273",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10274": {
+      "id": 10274,
+      "name": "Nanh Độc",
+      "desc": "Cassiopeia dùng răng độc tấn công và gây sát thương phép lên mục tiêu",
+      "icon": "jineng_10274",
+      "skill_type": 2,
+      "init_cd": 6.0,
+      "cd": 7.0,
+      "no_upgrade": false
+    },
+    "10275": {
+      "id": 10275,
+      "name": "Vụ Nổ Độc Hại",
+      "desc": "Cassiopeia phóng độc gây sát thương lớn vào 1 khu vực",
+      "icon": "jineng_10275",
+      "skill_type": 2,
+      "init_cd": 8.83,
+      "cd": 9.0,
+      "no_upgrade": false
+    },
+    "10276": {
+      "id": 10276,
+      "name": "Chướng Khí",
+      "desc": "Cassiopeia phóng 1 đám mây độc hại gây sát thương phép",
+      "icon": "jineng_10276",
+      "skill_type": 2,
+      "init_cd": 14.63,
+      "cd": 12.0,
+      "no_upgrade": false
+    },
+    "10281": {
+      "id": 10281,
+      "name": "Tấn công thường",
+      "desc": "Fiddlesticks-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10282": {
+      "id": 10282,
+      "name": "Kinh Hoàng",
+      "desc": "Những kẻ địch cạnh bên bị giảm kháng phép",
+      "icon": "jineng_10282",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10283": {
+      "id": 10283,
+      "name": "Bão Quạ",
+      "desc": "1 đám quạ bay quanh Fiddlesticks gây sát thương mỗi giây lên kẻ địch \\ntrong vùng ảnh hưởng",
+      "icon": "jineng_10283",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10284": {
+      "id": 10284,
+      "name": "Hút Máu",
+      "desc": "Gây sát thương phép lên mục tiêu \\nvà hút máu mục tiêu chuyển thành máu bản thân",
+      "icon": "jineng_10284",
+      "skill_type": 2,
+      "init_cd": 9.63,
+      "cd": 9.0,
+      "no_upgrade": false
+    },
+    "10285": {
+      "id": 10285,
+      "name": "Khiếp Hãi",
+      "desc": "Khiến cho một kẻ địch bị hoảng sợ. \\nTăng phòng ngự và giảm kháng phép",
+      "icon": "jineng_10285",
+      "skill_type": 2,
+      "init_cd": 15.795,
+      "cd": 12.0,
+      "no_upgrade": false
+    },
+    "10286": {
+      "id": 10286,
+      "name": "Cơn Gió Đen",
+      "desc": "Chưởng 1 luồng gió độc lên kẻ địch và nảy sang mục tiêu cạnh bên \\ngây sát thương và làm câm lặng nạn nhân",
+      "icon": "jineng_10286",
+      "skill_type": 2,
+      "init_cd": 6.0,
+      "cd": 8.0,
+      "no_upgrade": false
+    },
+    "10291": {
+      "id": 10291,
+      "name": "Tấn công thường",
+      "desc": "Morgana-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10292": {
+      "id": 10292,
+      "name": "Lực Hút Tâm Linh",
+      "desc": "Morgana sở hữu khả năng hút máu. \\nHồi máu cho bản thân dựa trên tỷ lệ sát thương phép thuật gây ra cho đối phương",
+      "icon": "jineng_10292",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10293": {
+      "id": 10293,
+      "name": "Trói Hồn",
+      "desc": "Sát thương và làm choáng toàn quân địch bằng những sợi xích bóng tối",
+      "icon": "jineng_10293",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10294": {
+      "id": 10294,
+      "name": "Khóa Bóng Tối",
+      "desc": "Morgana phóng ra một quả cầu năng lượng đen gây sát thương phép \\nvà trói buộc nạn nhân trúng phải",
+      "icon": "jineng_10294",
+      "skill_type": 2,
+      "init_cd": 6.0,
+      "cd": 10.0,
+      "no_upgrade": false
+    },
+    "10295": {
+      "id": 10295,
+      "name": "Vùng Đất Chết",
+      "desc": "Khiến vùng đất bị ám, kẻ địch đứng trong đó nhận sát thương liên tục",
+      "icon": "jineng_10295",
+      "skill_type": 2,
+      "init_cd": 12.0,
+      "cd": 12.0,
+      "no_upgrade": false
+    },
+    "10296": {
+      "id": 10296,
+      "name": "Khiên Đen",
+      "desc": "Tăng kháng phép cho toàn bộ đồng đội",
+      "icon": "jineng_10296",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10301": {
+      "id": 10301,
+      "name": "Tấn công thường",
+      "desc": "Rumble-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10302": {
+      "id": 10302,
+      "name": "Khổng Lồ Bãi Rác",
+      "desc": "Mỗi lần thi triển kỹ năng sẽ làm tăng sát thương",
+      "icon": "jineng_10302",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10303": {
+      "id": 10303,
+      "name": "Mưa Tên Lửa",
+      "desc": "Rumble khai hỏa một loạt tên lửa tạo ra một thảm lửa gây sát thương \\nlên các kẻ địch trong phạm vi",
+      "icon": "jineng_10303",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10304": {
+      "id": 10304,
+      "name": "Lao Móc Điện",
+      "desc": "Rumble bắn ra luồng điện gây sát thương phép lên mục tiêu",
+      "icon": "jineng_10304",
+      "skill_type": 2,
+      "init_cd": 6.0,
+      "cd": 7.0,
+      "no_upgrade": false
+    },
+    "10305": {
+      "id": 10305,
+      "name": "Súng Phun Lửa",
+      "desc": "Rumble đốt cháy các kẻ địch trước mặt hắn\\n gây sát thương hình nón theo mỗi giây",
+      "icon": "jineng_10305",
+      "skill_type": 2,
+      "init_cd": 8.83,
+      "cd": 9.0,
+      "no_upgrade": false
+    },
+    "10306": {
+      "id": 10306,
+      "name": "Khiên Phế Liệu",
+      "desc": "Rumble dựng lên một tấm khiên giúp tăng máu.",
+      "icon": "jineng_10306",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10311": {
+      "id": 10311,
+      "name": "Tấn công thường",
+      "desc": "Taric-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10312": {
+      "id": 10312,
+      "name": "Luyện Ngọc",
+      "desc": "Tấn công thường sẽ giúp tăng thêm năng lượng",
+      "icon": "jineng_10312",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10313": {
+      "id": 10313,
+      "name": "Tỏa Sáng Rực Rỡ",
+      "desc": "Taric nện búa lên mặt đất gây sát thương kẻ địch xung quanh",
+      "icon": "jineng_10313",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10314": {
+      "id": 10314,
+      "name": "Khích Lệ",
+      "desc": "Taric vận dụng sức mạnh từ lòng đất hồi máu cho bản thân và 1 đồng minh",
+      "icon": "jineng_10314",
+      "skill_type": 2,
+      "init_cd": 6.0,
+      "cd": 8.0,
+      "no_upgrade": false
+    },
+    "10315": {
+      "id": 10315,
+      "name": "Ánh Sáng",
+      "desc": "Taric phóng ra một quả cầu ánh sáng làm choáng và sát thương nạn nhân",
+      "icon": "jineng_10315",
+      "skill_type": 2,
+      "init_cd": 12.13,
+      "cd": 11.0,
+      "no_upgrade": false
+    },
+    "10316": {
+      "id": 10316,
+      "name": "Tan Vỡ",
+      "desc": "Tăng tấn công và sát thương phép thuật cho toàn quân",
+      "icon": "jineng_10316",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10321": {
+      "id": 10321,
+      "name": "Tấn công thường",
+      "desc": "Trundle-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10322": {
+      "id": 10322,
+      "name": "Cống Phẩm Đại Vương",
+      "desc": "Trundle nhận được thuộc tính hút máu",
+      "icon": "jineng_10322",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10323": {
+      "id": 10323,
+      "name": "Cột Băng",
+      "desc": "Trundle tạo ra một cột băng tại vị trí đã chọn \\n làm choáng kẻ địch xung quanh cột băng",
+      "icon": "jineng_10323",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10324": {
+      "id": 10324,
+      "name": "Chinh Phục",
+      "desc": "Trundle lập tức đánh cắp một số phần trăm máu của mục tiêu",
+      "icon": "jineng_10324",
+      "skill_type": 2,
+      "init_cd": 9.0,
+      "cd": 9.0,
+      "no_upgrade": false
+    },
+    "10325": {
+      "id": 10325,
+      "name": "Vương Quốc Băng Hàn",
+      "desc": "Trundle tạo ra 1 vùng trên mặt đất giúp gia tăng né đòn cho bản thân",
+      "icon": "jineng_10325",
+      "skill_type": 2,
+      "init_cd": 8.0,
+      "cd": 20.0,
+      "no_upgrade": false
+    },
+    "10326": {
+      "id": 10326,
+      "name": "Nhai Nuốt",
+      "desc": "Tăng bạo kích cho bản thân",
+      "icon": "jineng_10326",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10331": {
+      "id": 10331,
+      "name": "Tấn công thường",
+      "desc": "Amumu-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10332": {
+      "id": 10332,
+      "name": "Cú Đập Nguyền Rủa",
+      "desc": "Các đòn đánh của Amumu làm giảm kháng phép của mục tiêu trong thời gian ngắn",
+      "icon": "jineng_10332",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10333": {
+      "id": 10333,
+      "name": "Giận Dữ",
+      "desc": "Amumu trói kẻ địch xung quanh bằng các dải băng \\ngây sát thương và làm choáng kẻ địch",
+      "icon": "jineng_10333",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10334": {
+      "id": 10334,
+      "name": "Quăng Dải Băng",
+      "desc": "Amumu quăng 1 dải băng gây sát thương và làm choáng mục tiêu",
+      "icon": "jineng_10334",
+      "skill_type": 2,
+      "init_cd": 6.4,
+      "cd": 9.0,
+      "no_upgrade": false
+    },
+    "10335": {
+      "id": 10335,
+      "name": "Lời Nguyền Xác Ướp",
+      "desc": "Amumu có thể phóng cơn giận gây sát thương lên kẻ địch xung quanh",
+      "icon": "jineng_10335",
+      "skill_type": 2,
+      "init_cd": 3.0,
+      "cd": 6.0,
+      "no_upgrade": false
+    },
+    "10336": {
+      "id": 10336,
+      "name": "Tuyệt Vọng",
+      "desc": "Kẻ địch xung quanh rơi vào trạng thái đau đớn tột cùng \\nvà mất một số phần trăm máu tối đa của chúng mỗi giây",
+      "icon": "jineng_10336",
+      "skill_type": 2,
+      "init_cd": 9.4,
+      "cd": 12.0,
+      "no_upgrade": false
+    },
+    "10341": {
+      "id": 10341,
+      "name": "Tấn công thường",
+      "desc": "Caitlyn-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10342": {
+      "id": 10342,
+      "name": "Thiện Xạ",
+      "desc": "Tăng sát thương",
+      "icon": "jineng_10342",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10343": {
+      "id": 10343,
+      "name": "Bách Phát Bách Trúng",
+      "desc": "Caitlyn ngắm cẩn thận cho một cú bắn chuẩn xác \\ngây sát thương khủng khiếp lên 1 mục tiêu ở cự ly xa",
+      "icon": "jineng_10343",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10344": {
+      "id": 10344,
+      "name": "Bắn Xuyên Táo",
+      "desc": "Caitlyn tăng tốc độ bắn súng và gây sát thương vật lý theo đường thẳng",
+      "icon": "jineng_10344",
+      "skill_type": 2,
+      "init_cd": 8.0,
+      "cd": 8.0,
+      "no_upgrade": false
+    },
+    "10345": {
+      "id": 10345,
+      "name": "Lưới 90",
+      "desc": "Caitlyn bắn ra một tấm lưới gây ra sát thương phép và làm mục tiêu lùi về sau",
+      "icon": "jineng_10345",
+      "skill_type": 2,
+      "init_cd": 10.0,
+      "cd": 10.0,
+      "no_upgrade": false
+    },
+    "10346": {
+      "id": 10346,
+      "name": "Bẫy Yordle",
+      "desc": "Tăng tốc độ nhanh nhẹn",
+      "icon": "jineng_10346",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10351": {
+      "id": 10351,
+      "name": "Tấn công thường",
+      "desc": "Ezreal-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10352": {
+      "id": 10352,
+      "name": "Pháp Lực Gia Tăng",
+      "desc": "Tấn công trúng mục tiêu với bất cứ kỹ năng nào cũng sẽ giúp tăng tốc độ đánh",
+      "icon": "jineng_10352",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10353": {
+      "id": 10353,
+      "name": "Cung Ánh Sáng",
+      "desc": "Ezreal niệm chú 1 giây rồi bắn ra một vòng cung ánh sáng cực mạnh \\ngây sát thương phép lên mỗi kẻ địch bay xuyên qua",
+      "icon": "jineng_10353",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10354": {
+      "id": 10354,
+      "name": "Phát Bắn Thần Bí",
+      "desc": "Ezreal bắn một luồng sóng năng lượng gây sát thương vật lý \\nlên tướng địch ở phía trước",
+      "icon": "jineng_10354",
+      "skill_type": 2,
+      "init_cd": 6.0,
+      "cd": 6.0,
+      "no_upgrade": false
+    },
+    "10355": {
+      "id": 10355,
+      "name": "Tinh Hoa Tuôn Chảy",
+      "desc": "Ezreal bắn ra một dải năng lượng. \\nNếu bắn trúng thì sẽ gây ra sát thương cho nạn nhân",
+      "icon": "jineng_10355",
+      "skill_type": 2,
+      "init_cd": 14.67,
+      "cd": 13.0,
+      "no_upgrade": false
+    },
+    "10356": {
+      "id": 10356,
+      "name": "Dịch Chuyển Cổ Học",
+      "desc": "Tăng né đòn",
+      "icon": "jineng_10356",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10361": {
+      "id": 10361,
+      "name": "Tấn công thường",
+      "desc": "Riven-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10362": {
+      "id": 10362,
+      "name": "Kiếm Cổ Ngữ",
+      "desc": "Các kỹ năng của Riven tích tụ năng lượng cho thanh gươm của cô giúp \\ntăng sát thương vật lí cho lần công thường sau.",
+      "icon": "jineng_10362",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10363": {
+      "id": 10363,
+      "name": "Lưỡi Kiếm Lưu Đày",
+      "desc": "Riven tăng cường sức mạnh vũ khí của mình bằng năng lượng. \\nSau đó sử dụng kn Chém Gió công kích tầm xa cực mạnh.",
+      "icon": "jineng_10363",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10364": {
+      "id": 10364,
+      "name": "Kình Lực",
+      "desc": "Riven phóng chưởng sát thương và làm choáng kẻ địch xung quanh",
+      "icon": "jineng_10364",
+      "skill_type": 2,
+      "init_cd": 9.0,
+      "cd": 9.0,
+      "no_upgrade": false
+    },
+    "10365": {
+      "id": 10365,
+      "name": "Tam Bộ Kiếm",
+      "desc": "Riven có thể tung ra một chuỗi những cú đánh cực mạnh thay thế \\ncho tấn công thường",
+      "icon": "jineng_10365",
+      "skill_type": 2,
+      "init_cd": 7.0,
+      "cd": 7.0,
+      "no_upgrade": false
+    },
+    "10366": {
+      "id": 10366,
+      "name": "Xông Lên",
+      "desc": "Rumble dựng lên một tấm khiên giúp tăng máu.",
+      "icon": "jineng_10366",
+      "skill_type": 1,
+      "init_cd": 0.1,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10371": {
+      "id": 10371,
+      "name": "Tấn công thường",
+      "desc": "Zyra-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10372": {
+      "id": 10372,
+      "name": "Gai Nổi Loạn",
+      "desc": "Khi Zyra bị tiêu diệt cô sẽ biến trở lại hình dạng loài cây. \\nSau đó bắn gai về phía địch sát thương những nạn nhân trúng phải",
+      "icon": "jineng_10372",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10373": {
+      "id": 10373,
+      "name": "Rễ Cây",
+      "desc": "Zyra gọi ra một bụi cây kì dị tại vị trí đã chọn \\n gây sát thương phép lên những kẻ địch trong phạm vi",
+      "icon": "jineng_10373",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10374": {
+      "id": 10374,
+      "name": "Dây Gai",
+      "desc": "Zyra gọi những sợi dây leo trồi lên từ mặt đất trói mục tiêu lại \\ngây sát thương phép và bám vào chôn chân những kẻ bước ngang qua",
+      "icon": "jineng_10374",
+      "skill_type": 2,
+      "init_cd": 6.0,
+      "cd": 9.0,
+      "no_upgrade": false
+    },
+    "10375": {
+      "id": 10375,
+      "name": "Nở Rộ",
+      "desc": "Zyra quẳng một bó gai vào vị trí đã chọn. Chỉ một lúc sau sẽ phát nổ \\nvà bắn gai gây ra sát thương phép lên tất cả kẻ địch xung quanh",
+      "icon": "jineng_10375",
+      "skill_type": 2,
+      "init_cd": 12.17,
+      "cd": 12.0,
+      "no_upgrade": false
+    },
+    "10376": {
+      "id": 10376,
+      "name": "Xum Xuê",
+      "desc": "Tăng sát thương phép",
+      "icon": "jineng_10376",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10381": {
+      "id": 10381,
+      "name": "Tấn công thường",
+      "desc": "Xerath-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10382": {
+      "id": 10382,
+      "name": "Áp Xung Năng Lượng",
+      "desc": "Xerath được tăng thêm phòng ngự",
+      "icon": "jineng_10382",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10383": {
+      "id": 10383,
+      "name": "Nghi Thức Ma Pháp",
+      "desc": "Khi thi triển tuyệt kỹ sẽ trở về hình dáng thật sau đó tấn công \\ngây sát thương phép và làm choáng 3 mục tiêu",
+      "icon": "jineng_10383",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10384": {
+      "id": 10384,
+      "name": "Xung Kích Năng Lượng",
+      "desc": "Xerath phóng xung kích năng lượng gây sát thương phép cho mục tiêu \\ntheo đường thẳng",
+      "icon": "jineng_10384",
+      "skill_type": 2,
+      "init_cd": 9.0,
+      "cd": 9.0,
+      "no_upgrade": false
+    },
+    "10385": {
+      "id": 10385,
+      "name": "Vụ Nổ Năng Lượng",
+      "desc": "Bắn một dải năng lượng tầm xa \\ngây sát thương phép lên tất cả mục tiêu trúng phải",
+      "icon": "jineng_10385",
+      "skill_type": 2,
+      "init_cd": 6.0,
+      "cd": 7.0,
+      "no_upgrade": false
+    },
+    "10386": {
+      "id": 10386,
+      "name": "Điện Tích Cầu",
+      "desc": "Xerath phóng ra 1 quả cầu ma thuật gây sát thương phép \\nvà làm choáng mục tiêu xa bản thân nhất",
+      "icon": "jineng_10386",
+      "skill_type": 2,
+      "init_cd": 15.0,
+      "cd": 12.0,
+      "no_upgrade": false
+    },
+    "10391": {
+      "id": 10391,
+      "name": "Tấn công thường",
+      "desc": "Vayne-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10392": {
+      "id": 10392,
+      "name": "Thợ Săn Bóng Đêm",
+      "desc": "Khi bị tấn công thường sẽ có tỷ lệ phản kích bằng kỹ năng Kết Án",
+      "icon": "jineng_10392",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10393": {
+      "id": 10393,
+      "name": "Giờ Khắc Cuối Cùng",
+      "desc": "Trong thời khắc quyết định Vayne ở trạng thái tàng hình \\nvà không bị ảnh hưởng của tấn công thường và kỹ năng. \\nHết tàng hình thì tăng tốc độ đánh và lực tấn công",
+      "icon": "jineng_10393",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10394": {
+      "id": 10394,
+      "name": "Nhào Lộn",
+      "desc": "Vayne nhào lộn và bắn 1 mũi tên chí mạng gây sát thương cho mục tiêu",
+      "icon": "jineng_10394",
+      "skill_type": 2,
+      "init_cd": 8.0,
+      "cd": 8.0,
+      "no_upgrade": false
+    },
+    "10395": {
+      "id": 10395,
+      "name": "Kết Án",
+      "desc": "Vayne bắn một mũi tên cực đại vào mục tiêu gần mình nhất. \\nGây sát thương vật lý và đẩy lùi nạn nhân",
+      "icon": "jineng_10395",
+      "skill_type": 2,
+      "init_cd": 10.0,
+      "cd": 10.0,
+      "no_upgrade": false
+    },
+    "10396": {
+      "id": 10396,
+      "name": "Mũi Tên Bạc",
+      "desc": "Vayne gắn vào đầu mũi tên một thứ kim loại quý hiếm có đặc tính trừ tà \\ngiúp tăng thêm sát thương khi tấn công thường",
+      "icon": "jineng_10396",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10401": {
+      "id": 10401,
+      "name": "Tấn công thường",
+      "desc": "Swain-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10402": {
+      "id": 10402,
+      "name": "Chim Ăn Xác",
+      "desc": "Swain được hồi lại năng lượng bất cứ khi nào hắn tiêu diệt 1 đơn vị",
+      "icon": "jineng_10402",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10403": {
+      "id": 10403,
+      "name": "Chim Quỷ Hung Tợn",
+      "desc": "Swain biến thành một con quạ lớn sau đó triệu hồi 3 con quạ bay ra \\ntấn công những kẻ gần nhất và tạo ra sát thương phép lên nạn nhân. \\nĐồng thời hồi máu cho Swain dựa trên sát thương tạo ra.",
+      "icon": "jineng_10403",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10404": {
+      "id": 10404,
+      "name": "Phá Sức",
+      "desc": "Swain Swain lệnh cho con quạ của mình bay ra tấn công \\n(tạo ra sát thương phép 3 đoạn) và giữ chân kẻ địch",
+      "icon": "jineng_10404",
+      "skill_type": 2,
+      "init_cd": 9.2,
+      "cd": 8.0,
+      "no_upgrade": false
+    },
+    "10405": {
+      "id": 10405,
+      "name": "Trói Buộc",
+      "desc": "Swain gây ra sát thương phép lên 1 khu vực và giữ chân kẻ địch trong phạm vi",
+      "icon": "jineng_10405",
+      "skill_type": 2,
+      "init_cd": 12.07,
+      "cd": 10.0,
+      "no_upgrade": false
+    },
+    "10406": {
+      "id": 10406,
+      "name": "Tra Tấn",
+      "desc": "Swain thi triển ma pháp lên mục tiêu khiến mục tiêu mất máu liên tục",
+      "icon": "jineng_10406",
+      "skill_type": 2,
+      "init_cd": 6.0,
+      "cd": 6.0,
+      "no_upgrade": false
+    },
+    "10411": {
+      "id": 10411,
+      "name": "Tấn công thường",
+      "desc": "Janna-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10412": {
+      "id": 10412,
+      "name": "Thuận Gió",
+      "desc": "Tăng số năng lượng mà đồng đội nhân được",
+      "icon": "jineng_10412",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10413": {
+      "id": 10413,
+      "name": "Gió Lốc",
+      "desc": "Tạo ra một cơn bão cực mạnh gây ra sát thương phép \\nvà hất văng những kẻ địch ở phía trước",
+      "icon": "jineng_10413",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10414": {
+      "id": 10414,
+      "name": "Mắt Bão",
+      "desc": "Janna tạo ra một hộ giáp cho 1 đồng đội có máu thấp nhất. \\nHộ giáp giúp hồi máu và tăng sát thương",
+      "icon": "jineng_10414",
+      "skill_type": 2,
+      "init_cd": 6.0,
+      "cd": 7.0,
+      "no_upgrade": false
+    },
+    "10415": {
+      "id": 10415,
+      "name": "Gió Tây",
+      "desc": "Janna vận dụng sức mạnh của gió để giảm tốc độ tấn công \\nvà gây ra sát thương phép lên 1 mục tiêu",
+      "icon": "jineng_10415",
+      "skill_type": 2,
+      "init_cd": 9.0,
+      "cd": 10.0,
+      "no_upgrade": false
+    },
+    "10416": {
+      "id": 10416,
+      "name": "Gió Mùa",
+      "desc": "Janna tạo ra 1 luồng gió bảo vệ và giúp hồi máu cho các đồng đội \\nxung quanh bản thân",
+      "icon": "jineng_10416",
+      "skill_type": 2,
+      "init_cd": 12.07,
+      "cd": 12.0,
+      "no_upgrade": false
+    },
+    "10421": {
+      "id": 10421,
+      "name": "Tấn công thường",
+      "desc": "Yorick-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10422": {
+      "id": 10422,
+      "name": "Giao Kèo Ma Quỉ",
+      "desc": "Mỗi lần phóng thích 1 điềm báo sẽ giảm trừ vĩnh viễn sát thương \\nsau này chịu phải",
+      "icon": "jineng_10422",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10423": {
+      "id": 10423,
+      "name": "Điềm Báo Chết Chóc",
+      "desc": "Yorick tạo ra 1 bản sao linh hồn từ 1 đồng đội có máu ít nhất. \\nBản sao linh hồn có kỹ năng và năng lượng giống bản chính nhưng chỉ có 60% \\nnăng lực bản chính. Nếu bản chính bị tiêu diệt thì bản sao sẽ thay bản chính",
+      "icon": "jineng_10423",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10424": {
+      "id": 10424,
+      "name": "Điềm Báo Nạn Đói",
+      "desc": "Gây sát thương cho tướng yếu nhất bên địch \\nđồng thời hồi máu cho bản thân và gọi ra Yorick đói khát",
+      "icon": "jineng_10424",
+      "skill_type": 2,
+      "init_cd": 2.0,
+      "cd": 8.0,
+      "no_upgrade": false
+    },
+    "10425": {
+      "id": 10425,
+      "name": "Điềm Báo Bệnh Dịch",
+      "desc": "Yorick gây sát thương phép lên 1 khu vực đồng thời gọi ra Yorick thối rữa",
+      "icon": "jineng_10425",
+      "skill_type": 2,
+      "init_cd": 11.0,
+      "cd": 11.0,
+      "no_upgrade": false
+    },
+    "10426": {
+      "id": 10426,
+      "name": "Điềm Báo Chiến Tranh",
+      "desc": "Yorick sát thương lên 1 mục tiêu gần nhất và triệu hồi 1 linh hồn",
+      "icon": "jineng_10426",
+      "skill_type": 2,
+      "init_cd": 15.0,
+      "cd": 15.0,
+      "no_upgrade": false
+    },
+    "10431": {
+      "id": 10431,
+      "name": "Tấn công thường",
+      "desc": "Katarina-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 999.0,
+      "cd": 999.0,
+      "no_upgrade": true
+    },
+    "10432": {
+      "id": 10432,
+      "name": "Tham Lam",
+      "desc": "Mỗi lần tấn công thường đều giúp tăng năng lượng cho bản thân",
+      "icon": "jineng_10432",
+      "skill_type": 2,
+      "init_cd": 2.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10433": {
+      "id": 10433,
+      "name": "Bông Sen Tử Thần",
+      "desc": "Katarina phóng đao cực nhanh vào tối đa 3 tướng địch cạnh bên \\ntạo ra sát thương phép cực lớn",
+      "icon": "jineng_10433",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10434": {
+      "id": 10434,
+      "name": "Phi Dao",
+      "desc": "Katarina phóng phi đao nảy xung quanh địch 4 lần tạo ra sát thương phép. \\nNếu mục tiêu không bị tiêu diệt thì sẽ chuyển qua kỹ năng thuấn bộ",
+      "icon": "jineng_10434",
+      "skill_type": 2,
+      "init_cd": 3.0,
+      "cd": 3.0,
+      "no_upgrade": false
+    },
+    "10435": {
+      "id": 10435,
+      "name": "Ác Kiếm",
+      "desc": "Katarina điều khiển những chiếc đao bay quanh người \\n chúng sẽ gây sát thương phép lên tất cả kẻ địch trong vùng ảnh hưởng",
+      "icon": "jineng_10435",
+      "skill_type": 2,
+      "init_cd": 7.0,
+      "cd": 6.0,
+      "no_upgrade": false
+    },
+    "10436": {
+      "id": 10436,
+      "name": "Ám Sát",
+      "desc": "Gây sát thương phép lên xung quanh và tăng kháng phép \\n. Nếu không diệt được mục \\ntiêu thì chuyển qua Thép Độ",
+      "icon": "jineng_10436",
+      "skill_type": 2,
+      "init_cd": 5.0,
+      "cd": 5.0,
+      "no_upgrade": false
+    },
+    "10441": {
+      "id": 10441,
+      "name": "Tấn công thường",
+      "desc": "Jax-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10442": {
+      "id": 10442,
+      "name": "Không Khoan Nhượng",
+      "desc": "Mỗi lần tấn công thường sẽ giúp Jax gia tăng tốc độ đánh \\nvà tăng sát thương phép",
+      "icon": "jineng_10442",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10443": {
+      "id": 10443,
+      "name": "Sức Mạnh Bậc Thầy",
+      "desc": "Tăng cao kháng phép và phòng ngự bản thân",
+      "icon": "jineng_10443",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10444": {
+      "id": 10444,
+      "name": "Nhảy Và Nện",
+      "desc": "Jax nhảy về phía mục tiêu và gây ra sát thương vật lý rất lớn ",
+      "icon": "jineng_10444",
+      "skill_type": 2,
+      "init_cd": 9.0,
+      "cd": 9.0,
+      "no_upgrade": false
+    },
+    "10445": {
+      "id": 10445,
+      "name": "Phản Công",
+      "desc": "Ở thế thủ trong 2 giây giúp tránh được tất cả những đòn đánh thường. \\nVà sau khi kết thúc trạng thái này thì sẽ gây ra sát thương vật lý \\ncho các mục tiêu xung quanh bản thân đồng thời làm choáng mục tiêu bị đánh trúng",
+      "icon": "jineng_10445",
+      "skill_type": 2,
+      "init_cd": 3.0,
+      "cd": 6.0,
+      "no_upgrade": false
+    },
+    "10446": {
+      "id": 10446,
+      "name": "Vận Sức",
+      "desc": "Jax xuất chiêu cực nhanh và gây ra sát thương vật lý rất lớn",
+      "icon": "jineng_10446",
+      "skill_type": 2,
+      "init_cd": 13.0,
+      "cd": 13.0,
+      "no_upgrade": false
+    },
+    "10451": {
+      "id": 10451,
+      "name": "Tấn công thường",
+      "desc": "Corki-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10452": {
+      "id": 10452,
+      "name": "Mảnh Đạn Hextech",
+      "desc": "Corki tấn công thường sẽ gây thêm sát thương phép lên mục tiêu",
+      "icon": "jineng_10452",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10453": {
+      "id": 10453,
+      "name": "Tên Lửa Định Hướng",
+      "desc": "Corki bắn 9 quả tên lửa vào mục tiêu. Tên lửa sẽ tấn công mục tiêu có \\n máu thấp trước. Mỗi mục tiêu tối đa chịu 3 quả tên lửa.",
+      "icon": "jineng_10453",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10454": {
+      "id": 10454,
+      "name": "Bom Phốt-pho",
+      "desc": "Corki bắn 1 quả bom sáng gây sát thương vật lý lên 1 khu vực. \\n Kẻ địch trong khu vực không thể thi triển né đòn.",
+      "icon": "jineng_10454",
+      "skill_type": 2,
+      "init_cd": 10.0,
+      "cd": 10.0,
+      "no_upgrade": false
+    },
+    "10455": {
+      "id": 10455,
+      "name": "Thảm Lửa",
+      "desc": "Corki bay đến vị trí mục tiêu, thả bom tạo ra một vệt lửa thiêu đốt \\nnhững kẻ địch đứng trên đó.",
+      "icon": "jineng_10455",
+      "skill_type": 2,
+      "init_cd": 15.0,
+      "cd": 15.0,
+      "no_upgrade": false
+    },
+    "10456": {
+      "id": 10456,
+      "name": "Súng Máy",
+      "desc": "Corki tấn công thường và kỹ năng sẽ tăng Xuyên Giáp",
+      "icon": "jineng_10456",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10461": {
+      "id": 10461,
+      "name": "Tấn công thường",
+      "desc": "Irelia-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10462": {
+      "id": 10462,
+      "name": "Tinh Thần Ionia",
+      "desc": "Irelia miễn dịch với Choáng",
+      "icon": "jineng_10462",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10463": {
+      "id": 10463,
+      "name": "Lưỡi Kiếm Ưu Việt",
+      "desc": "Irelia ném 4 tinh linh kiếm gây ra sát thương vật lí lên 1 phạm vi nhỏ\\n và hồi máu cho bản thân dựa trên sát thương gây ra",
+      "icon": "jineng_10463",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10464": {
+      "id": 10464,
+      "name": "Đâm Kiếm",
+      "desc": "Irelia lao đến tấn công và gây ra sát thương vật lý cực lớn cho mục tiêu",
+      "icon": "jineng_10464",
+      "skill_type": 2,
+      "init_cd": 6.0,
+      "cd": 9.0,
+      "no_upgrade": false
+    },
+    "10465": {
+      "id": 10465,
+      "name": "Nhát Chém Cân Bằng",
+      "desc": "Irelia đánh một cú xuyên phá gây ra sát thương và làm choáng mục tiêu",
+      "icon": "jineng_10465",
+      "skill_type": 2,
+      "init_cd": 11.0,
+      "cd": 12.0,
+      "no_upgrade": false
+    },
+    "10466": {
+      "id": 10466,
+      "name": "Kiếm Thuật Hiten",
+      "desc": "Irelia tấn công được tăng thêm sát thương",
+      "icon": "jineng_10466",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10471": {
+      "id": 10471,
+      "name": "Tấn công thường",
+      "desc": "Nasus-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10472": {
+      "id": 10472,
+      "name": "Kẻ Nuốt Chửng Linh Hồn",
+      "desc": "Mỗi lần tấn công đều hút máu của mục tiêu",
+      "icon": "jineng_10472",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10473": {
+      "id": 10473,
+      "name": "Cơn Cuồng Nộ Sa Mạc",
+      "desc": "Nasus hóa thân thành thần chết hút máu mục tiêu đồng thời \\ntăng lực tấn công cho bản thân",
+      "icon": "jineng_10473",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10474": {
+      "id": 10474,
+      "name": "Quyền Trượng Linh Hồn",
+      "desc": "Gây sát thương vật lý lớn và hút lực tấn công của mục tiêu",
+      "icon": "jineng_10474",
+      "skill_type": 2,
+      "init_cd": 8.0,
+      "cd": 8.0,
+      "no_upgrade": false
+    },
+    "10475": {
+      "id": 10475,
+      "name": "Lão Hóa",
+      "desc": "Nasus làm thoái hóa mục tiêu; giảm tốc độ đánh của mục tiêu",
+      "icon": "jineng_10475",
+      "skill_type": 2,
+      "init_cd": 15.0,
+      "cd": 15.0,
+      "no_upgrade": false
+    },
+    "10476": {
+      "id": 10476,
+      "name": "Lửa Tâm Linh",
+      "desc": "Nasus tạo ra một vòng xoáy lửa linh hồn tại vị trí đã chọn, gây sát thương và giảm giáp của những kẻ địch trong vùng ảnh hưởng.",
+      "icon": "jineng_10476",
+      "skill_type": 2,
+      "init_cd": 12.0,
+      "cd": 12.0,
+      "no_upgrade": false
+    },
+    "10481": {
+      "id": 10481,
+      "name": "Tấn công thường",
+      "desc": "Miss Fortune-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10482": {
+      "id": 10482,
+      "name": "Sải Bước",
+      "desc": "Miss Fortune được tăng né đòn",
+      "icon": "jineng_10482",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10483": {
+      "id": 10483,
+      "name": "Bão Đạn",
+      "desc": "Miss Fortune bắn liên tục hàng loạt đạn theo hình nón phía trước \\ngây một lượng sát thương lớn lên kẻ địch",
+      "icon": "jineng_10483",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10484": {
+      "id": 10484,
+      "name": "Mưa Đạn",
+      "desc": "Miss Fortune bắn một cơn mưa đạn vào một địa điểm \\ngây sát thương vật lý lên những kẻ địch và làm chậm chúng",
+      "icon": "jineng_10484",
+      "skill_type": 2,
+      "init_cd": 12.0,
+      "cd": 12.0,
+      "no_upgrade": false
+    },
+    "10485": {
+      "id": 10485,
+      "name": "Đạn Nhiễm Độc",
+      "desc": "Miss Fortune bắn liên tục 2 phát đạn gây ra 2 lần sát thương vật lý \\nlên mục tiêu và khiến cho mục tiêu không thể hồi máu và hút máu \\ntrong 1 khoảng thời gian",
+      "icon": "jineng_10485",
+      "skill_type": 2,
+      "init_cd": 8.0,
+      "cd": 8.0,
+      "no_upgrade": false
+    },
+    "10486": {
+      "id": 10486,
+      "name": "Bắn Một Được Hai",
+      "desc": "Miss Fortune tấn công thường cũng khiến kẻ địch ở sau mục tiêu \\nchịu sát thương",
+      "icon": "jineng_10486",
+      "skill_type": 2,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": false
+    },
+    "10491": {
+      "id": 10491,
+      "name": "Tấn công thường",
+      "desc": "Gnar-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "10492": {
+      "id": 10492,
+      "name": "Đột Biến Gien",
+      "desc": "Gnar sử dụng kỹ năng sẽ hồi máu cho bản thân",
+      "icon": "jineng_10492",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "10493": {
+      "id": 10493,
+      "name": "GNAR!",
+      "desc": "Gnar biến thành khổng lồ và đánh bay kẻ địch gần đó \\ngây ra sát thương vật lý và làm choáng chúng",
+      "icon": "jineng_10493",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "10494": {
+      "id": 10494,
+      "name": "Ném Boomerang",
+      "desc": "Gnar bắn nỏ khiến kẻ địch chịu phải sát thương vật lý. \\nNỏ có thể sát thương 2 lần",
+      "icon": "jineng_10494",
+      "skill_type": 2,
+      "init_cd": 5.0,
+      "cd": 12.0,
+      "no_upgrade": false
+    },
+    "10495": {
+      "id": 10495,
+      "name": "Nhún Nhảy",
+      "desc": "Gnar nhảy đến gần mục tiêu và khiến cho mục tiêu xung quanh \\n chịu phải sát thương vật lý sau đó nhanh chóng nhảy về chỗ cũ.",
+      "icon": "jineng_10495",
+      "skill_type": 2,
+      "init_cd": 7.0,
+      "cd": 7.0,
+      "no_upgrade": false
+    },
+    "10496": {
+      "id": 10496,
+      "name": "Quá Khích",
+      "desc": "Gnar biến thành khổng lồ và gây ra sát thương vật lý \\nvà làm choáng mục tieu xung quanh đó",
+      "icon": "jineng_10496",
+      "skill_type": 2,
+      "init_cd": 10.0,
+      "cd": 10.0,
+      "no_upgrade": false
+    },
+    "20011": {
+      "id": 20011,
+      "name": "Tấn công thường",
+      "desc": "",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 2.0,
+      "cd": 2.0,
+      "no_upgrade": true
+    },
+    "20012": {
+      "id": 20012,
+      "name": "Giáp Kháng Vật Lý",
+      "desc": "",
+      "icon": "",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "20013": {
+      "id": 20013,
+      "name": "Giáp Kháng Phép",
+      "desc": "",
+      "icon": "",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "20021": {
+      "id": 20021,
+      "name": "Tấn công thường",
+      "desc": "",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 2.1,
+      "cd": 2.1,
+      "no_upgrade": true
+    },
+    "20031": {
+      "id": 20031,
+      "name": "Tấn công thường",
+      "desc": "",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 2.2,
+      "cd": 2.2,
+      "no_upgrade": true
+    },
+    "20041": {
+      "id": 20041,
+      "name": "Tấn công thường",
+      "desc": "",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 2.3,
+      "cd": 2.3,
+      "no_upgrade": true
+    },
+    "20051": {
+      "id": 20051,
+      "name": "Tấn công thường",
+      "desc": "",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 2.4,
+      "cd": 2.4,
+      "no_upgrade": true
+    },
+    "20061": {
+      "id": 20061,
+      "name": "Tấn công thường",
+      "desc": "",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 2.0,
+      "cd": 2.0,
+      "no_upgrade": true
+    },
+    "20071": {
+      "id": 20071,
+      "name": "Tấn công thường",
+      "desc": "",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 2.0,
+      "cd": 2.0,
+      "no_upgrade": true
+    },
+    "20081": {
+      "id": 20081,
+      "name": "Tấn công thường",
+      "desc": "",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 2.0,
+      "cd": 2.0,
+      "no_upgrade": true
+    },
+    "20091": {
+      "id": 20091,
+      "name": "Tấn công thường",
+      "desc": "",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 2.0,
+      "cd": 2.0,
+      "no_upgrade": true
+    },
+    "20101": {
+      "id": 20101,
+      "name": "Tấn công thường",
+      "desc": "",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 2.0,
+      "cd": 2.0,
+      "no_upgrade": true
+    },
+    "20111": {
+      "id": 20111,
+      "name": "Tấn công thường",
+      "desc": "",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 2.0,
+      "cd": 2.0,
+      "no_upgrade": true
+    },
+    "20121": {
+      "id": 20121,
+      "name": "Tấn công thường",
+      "desc": "",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 2.0,
+      "cd": 2.0,
+      "no_upgrade": true
+    },
+    "20131": {
+      "id": 20131,
+      "name": "Tấn công thường",
+      "desc": "",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 2.0,
+      "cd": 2.0,
+      "no_upgrade": true
+    },
+    "20141": {
+      "id": 20141,
+      "name": "Tấn công thường",
+      "desc": "",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 2.0,
+      "cd": 2.0,
+      "no_upgrade": true
+    },
+    "20151": {
+      "id": 20151,
+      "name": "Tấn công thường",
+      "desc": "",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 2.0,
+      "cd": 2.0,
+      "no_upgrade": true
+    },
+    "20161": {
+      "id": 20161,
+      "name": "Tấn công thường",
+      "desc": "",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 2.0,
+      "cd": 2.0,
+      "no_upgrade": true
+    },
+    "20171": {
+      "id": 20171,
+      "name": "Tấn công thường",
+      "desc": "",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 2.0,
+      "cd": 2.0,
+      "no_upgrade": true
+    },
+    "20181": {
+      "id": 20181,
+      "name": "Tấn công thường",
+      "desc": "",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 2.0,
+      "cd": 2.0,
+      "no_upgrade": true
+    },
+    "20191": {
+      "id": 20191,
+      "name": "Tấn công thường",
+      "desc": "",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 2.0,
+      "cd": 2.0,
+      "no_upgrade": true
+    },
+    "20201": {
+      "id": 20201,
+      "name": "Tấn công thường",
+      "desc": "",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 2.0,
+      "cd": 2.0,
+      "no_upgrade": true
+    },
+    "20211": {
+      "id": 20211,
+      "name": "Tấn công thường",
+      "desc": "",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 2.0,
+      "cd": 2.0,
+      "no_upgrade": true
+    },
+    "20221": {
+      "id": 20221,
+      "name": "Tấn công thường",
+      "desc": "",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 2.0,
+      "cd": 2.0,
+      "no_upgrade": true
+    },
+    "21011": {
+      "id": 21011,
+      "name": "Tấn công thường",
+      "desc": "",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.5,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "21012": {
+      "id": 21012,
+      "name": "Sinh ra",
+      "desc": "",
+      "icon": "",
+      "skill_type": 2,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "21021": {
+      "id": 21021,
+      "name": "Tấn công thường",
+      "desc": "",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.5,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "21031": {
+      "id": 21031,
+      "name": "Tấn công thường",
+      "desc": "",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.5,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "21032": {
+      "id": 21032,
+      "name": "Trong suốt",
+      "desc": "",
+      "icon": "",
+      "skill_type": 2,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "21040": {
+      "id": 21040,
+      "name": "Baron",
+      "desc": "",
+      "icon": "",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "21041": {
+      "id": 21041,
+      "name": "Tấn công thường",
+      "desc": "",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.5,
+      "cd": 3.0,
+      "no_upgrade": true
+    },
+    "21042": {
+      "id": 21042,
+      "name": "Giáp Da",
+      "desc": "Baron miễn dịch với các loại kỹ năng khống chế",
+      "icon": "",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "21043": {
+      "id": 21043,
+      "name": "Đấng Tối Cao Nổi Giận",
+      "desc": "Sát thương mục tiêu hàng trước \\nvà khiến mục tiêu debuff - tăng sát thương phép mà mục tiêu chịu phải",
+      "icon": "",
+      "skill_type": 2,
+      "init_cd": 5.0,
+      "cd": 10.0,
+      "no_upgrade": true
+    },
+    "21044": {
+      "id": 21044,
+      "name": "Độc Dược Ăn Mòn",
+      "desc": "Sát thương mục tiêu hàng sau \\nvà khiến mục tiêu debuff - giảm sát thương mà mục tiêu gây ra cho Baron",
+      "icon": "",
+      "skill_type": 2,
+      "init_cd": 10.0,
+      "cd": 10.0,
+      "no_upgrade": true
+    },
+    "21045": {
+      "id": 21045,
+      "name": "Độc Phun Trào",
+      "desc": "Gây sát thương và hất văng toàn quân địch lên không trung",
+      "icon": "",
+      "skill_type": 2,
+      "init_cd": 30.0,
+      "cd": 30.0,
+      "no_upgrade": true
+    },
+    "21046": {
+      "id": 21046,
+      "name": "Cú Đánh Càn Quét",
+      "desc": "Baron dùng cơ thể tấn công quân địch xung quanh \\nvà hất văng nạn nhân lên",
+      "icon": "",
+      "skill_type": 2,
+      "init_cd": 60.0,
+      "cd": 60.0,
+      "no_upgrade": true
+    },
+    "21081": {
+      "id": 21081,
+      "name": "Tấn công thường",
+      "desc": "",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.5,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "22011": {
+      "id": 22011,
+      "name": "Tấn công thường",
+      "desc": "Bạch Nhật Nương-Tấn công thường",
+      "icon": "",
+      "skill_type": 3,
+      "init_cd": 0.0,
+      "cd": 0.1,
+      "no_upgrade": true
+    },
+    "22012": {
+      "id": 22012,
+      "name": "Lực Hút Tâm Linh",
+      "desc": "Dựa trên sát thương tạo ra mà hồi máu cho bản thân",
+      "icon": "jineng_10292",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": true
+    },
+    "22013": {
+      "id": 22013,
+      "name": "Trói Hồn",
+      "desc": "Sát thương và làm choáng toàn quân địch bằng những sợi xích bóng tối",
+      "icon": "jineng_10293",
+      "skill_type": 0,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    },
+    "22014": {
+      "id": 22014,
+      "name": "Khóa Bóng Tối",
+      "desc": "Ném 1 quả cầu phép gây sát thương phép và giam cầm mục tiêu",
+      "icon": "jineng_10294",
+      "skill_type": 2,
+      "init_cd": 10.0,
+      "cd": 10.0,
+      "no_upgrade": false
+    },
+    "22015": {
+      "id": 22015,
+      "name": "Vùng Đất Chết",
+      "desc": "Niệm chú lên 1 khu vực khiến cho mục tiêu trong khu vực chịu sát thương \\nliên tục",
+      "icon": "jineng_10295",
+      "skill_type": 2,
+      "init_cd": 12.0,
+      "cd": 12.0,
+      "no_upgrade": false
+    },
+    "22016": {
+      "id": 22016,
+      "name": "Khiên Đen",
+      "desc": "Tăng kháng phép cho toàn bộ đồng đội",
+      "icon": "jineng_10296",
+      "skill_type": 1,
+      "init_cd": 0.0,
+      "cd": 0.0,
+      "no_upgrade": false
+    }
+  }
+}

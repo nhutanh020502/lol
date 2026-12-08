@@ -1,0 +1,16 @@
+# APK & extracted game binaries
+*.apk
+*.idsig
+apk_extracted/
+
+# Secrets & keys
+.env
+*.keystore
+
+# Compiled binaries, packages & caches
+__pycache__/
+*.pyc
+*.exe
+*.dll
+*.bak
+*.nupkg
